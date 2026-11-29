@@ -2,8 +2,26 @@
 # Actualizado em cada edição pelas tarefas agendadas (página "dados/ataques" no Notion).
 # Regras: só ataques noticiados por meios credíveis ou confirmados pela empresa; nunca links
 # para sites de grupos criminosos nem para dados roubados. Os resolvidos saem 30 dias depois.
-actualizado: 2026-11-28 19:55
+actualizado: 2026-11-29 19:55
 ataques:
+  - id: pcloud-pass
+    empresa: pCloud (gestor de senhas pCloud Pass)
+    sector: Tecnologia
+    pais: Suíça
+    regiao: europa
+    tipo: Intrusão com exposição de e-mails
+    detectado: 2026-11-29
+    resolvido:
+    estado: recuperacao
+    autores: Desconhecidos
+    confirmado: sim
+    resumo: "Hackers expuseram os e-mails de alguns clientes do pCloud Pass e tentaram entrar nas contas. A empresa diz que travou o ataque e que as senhas guardadas não foram afectadas."
+    noticias:
+      - hackers-atacam-gestor-de-senhas-da-pcloud
+    fontes:
+      - nome: "Cyber Security News: Hackers Breach pCloud Pass, Expose User Emails, Then Trigger Login Alerts Despite 2FA"
+        url: https://cybersecuritynews.com/pcloud-pass-sent-login-alerts/
+
   - id: forca-aerea-eua-cloud-one
     empresa: Força Aérea dos EUA (Cloud One)
     sector: Defesa
