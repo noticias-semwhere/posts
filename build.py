@@ -25,6 +25,7 @@ import yaml
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
 from ilustracoes import svg as ilustracao
+from seguranca import limpar_html, url_fonte_segura
 
 ROOT = Path(__file__).parent
 CONTENT = ROOT / "content"
@@ -79,10 +80,16 @@ def ler(pasta):
         meta["data_pt"] = data_pt(data)
         meta["data_curta"] = data_curta(data)
         meta["iso"] = data.isoformat()
+        fontes = []
         for fonte in meta.get("fontes") or []:
+            if not isinstance(fonte, dict) or not url_fonte_segura(fonte.get("url")):
+                print(f"Aviso: {f.name}: fonte ignorada (link inválido): {fonte!r}")
+                continue
             fonte["dominio"] = dominio(fonte["url"])
+            fontes.append(fonte)
+        meta["fontes"] = fontes
         meta["slug"] = meta.get("slug") or re.sub(r"^\d{4}-\d{2}-\d{2}-", "", f.stem)
-        meta["corpo_html"] = markdown.markdown(corpo, extensions=["extra", "sane_lists"])
+        meta["corpo_html"] = limpar_html(markdown.markdown(corpo, extensions=["extra", "sane_lists"]))
         palavras = len(re.findall(r"\w+", corpo))
         meta["leitura"] = max(1, math.ceil(palavras / 200))
         meta["palavras"] = palavras
@@ -173,8 +180,14 @@ def ler_ataques(noticias):
                 print(f"Aviso: ataques.yaml, {aid}: a notícia {s!r} não existe no blog")
         artigos.sort(key=lambda n: n["data"], reverse=True)
         a["artigos"] = artigos
+        fontes = []
         for fonte in a.get("fontes") or []:
+            if not isinstance(fonte, dict) or not url_fonte_segura(fonte.get("url")):
+                print(f"Aviso: ataques.yaml, {aid}: fonte ignorada (link inválido): {fonte!r}")
+                continue
             fonte["dominio"] = dominio(fonte["url"])
+            fontes.append(fonte)
+        a["fontes"] = fontes
         filtros = [a["estado"]]
         if a.get("regiao") == "africa" or a.get("pais") == "Angola":
             filtros.append("africa")
@@ -304,7 +317,7 @@ def main():
         render(e, "dica.html", f"{d['url']}index.html", it=d, outras=[x for x in dicas if x is not d][:4], og=d["og"])
     sobre = (CONTENT / "sobre.md").read_text(encoding="utf-8")
     render(e, "pagina.html", "sobre/index.html", titulo="Sobre",
-           corpo_html=markdown.markdown(sobre, extensions=["extra"]))
+           corpo_html=limpar_html(markdown.markdown(sobre, extensions=["extra"])))
     render(e, "404.html", "404.html", root=SITE.get("caminho_base", "/"))
 
     # RSS e sitemap
