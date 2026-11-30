@@ -1,7 +1,6 @@
 # Gera e publica o blog no GitHub Pages.
 # - A cada envio para o ramo main.
 # - De 10 em 10 minutos: vai buscar ao Notion os artigos com Estado "Publicar" (segredo NOTION_TOKEN).
-# - Se existir um site.zip no repositório, extrai-o primeiro.
 name: Publicar o blog
 on:
   push:
@@ -24,19 +23,6 @@ jobs:
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
-
-      - name: Extrair site.zip (se existir)
-        run: |
-          if [ -f site.zip ]; then
-            unzip -o site.zip -d .
-            git rm -q --cached site.zip || true
-            rm -f site.zip
-            git config user.name "noticias.semwhere"
-            git config user.email "actions@users.noreply.github.com"
-            git add -A
-            git commit -m "Extrair site.zip" || echo "Nada para guardar"
-            git push
-          fi
 
       - uses: actions/setup-python@v5
         with:
