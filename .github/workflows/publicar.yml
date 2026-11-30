@@ -71,7 +71,7 @@ jobs:
         if: steps.decidir.outputs.publicar == 'sim'
         run: python build.py --og
 
-      - uses: actions/configure-pages@v5
+      - uses: actions/configure-pages@v6
         if: steps.decidir.outputs.publicar == 'sim'
 
       - uses: actions/upload-pages-artifact@v3
