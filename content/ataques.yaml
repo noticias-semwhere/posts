@@ -2,8 +2,62 @@
 # Actualizado em cada edição pelas tarefas agendadas (página "dados/ataques" no Notion).
 # Regras: só ataques noticiados por meios credíveis ou confirmados pela empresa; nunca links
 # para sites de grupos criminosos nem para dados roubados. Os resolvidos saem 30 dias depois.
-actualizado: 2026-11-29 19:55
+actualizado: 2026-11-30 08:05
 ataques:
+  - id: kenya-ecitizen
+    empresa: eCitizen (portal de serviços públicos do Quénia)
+    sector: Administração pública
+    pais: Quénia
+    regiao: africa
+    tipo: Roubo e divulgação de dados de identidade
+    detectado: 2026-11-24
+    resolvido:
+    estado: em-curso
+    autores: ByteToBreach (reivindicação)
+    confirmado: sim
+    resumo: "Documentos de identidade roubados do eCitizen começaram a ser publicados na Internet. O Governo reconheceu acessos indevidos e investiga, mas ainda não confirmou os 32 milhões de pessoas apontados pelo Nation."
+    noticias:
+      - hackers-divulgam-dados-de-milhoes-de-quenianos
+    fontes:
+      - nome: "Cyber Security News: Kenya eCitizen Data Breach – Hackers Reportedly Leak Identity Records of 32 Million Kenyans"
+        url: https://cybersecuritynews.com/kenya-ecitizen-data-breach/
+
+  - id: new-balance-japao
+    empresa: New Balance Japão (loja online)
+    sector: Comércio
+    pais: Japão
+    regiao: asia
+    tipo: Ataque a um fornecedor com fuga de dados
+    detectado: 2026-11-29
+    resolvido:
+    estado: em-curso
+    autores: Desconhecidos
+    confirmado: sim
+    resumo: "Um ataque ao KARTE, um serviço externo usado no site, expôs até 3,74 milhões de registos de clientes da loja online japonesa. A empresa ainda não detalhou todos os dados afectados."
+    noticias:
+      - hackers-expoem-dados-de-clientes-da-new-balance
+    fontes:
+      - nome: "Cyber Security News: New Balance Japan Data Breach Exposes 3.74 Million Customer Records After KARTE Cyberattack"
+        url: https://cybersecuritynews.com/new-balance-japan-data-breach/
+
+  - id: college-board
+    empresa: College Board (exame SAT)
+    sector: Educação
+    pais: Estados Unidos
+    regiao: americas
+    tipo: Intrusão com exposição de nomes e e-mails
+    detectado: 2026-11-29
+    resolvido:
+    estado: em-curso
+    autores: Desconhecidos
+    confirmado: sim
+    resumo: "Hackers viram nomes e e-mails de utilizadores da organização que aplica o SAT e pediram a troca de senhas de algumas contas. Os utilizadores devem mudar a senha no site oficial."
+    noticias:
+      - ataque-a-organizadora-do-exame-sat-expoe-dados
+    fontes:
+      - nome: "Cyber Security News: SAT Provider College Board Hacked, Exposing User Data and Triggering Password Resets"
+        url: https://cybersecuritynews.com/sat-provider-college-board-hacked/
+
   - id: pcloud-pass
     empresa: pCloud (gestor de senhas pCloud Pass)
     sector: Tecnologia
