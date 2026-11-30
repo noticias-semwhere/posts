@@ -1,0 +1,15 @@
+# Avisos e propostas de actualização automáticas (Dependabot).
+# Uma vez por semana, o GitHub verifica as bibliotecas Python (requirements.txt) e as
+# actions do workflow e abre um pedido de alteração (pull request) quando houver versões novas.
+version: 2
+updates:
+  - package-ecosystem: "pip"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 5
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 5
