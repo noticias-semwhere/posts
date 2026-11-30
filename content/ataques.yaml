@@ -2,8 +2,64 @@
 # Actualizado em cada edição pelas tarefas agendadas (página "dados/ataques" no Notion).
 # Regras: só ataques noticiados por meios credíveis ou confirmados pela empresa; nunca links
 # para sites de grupos criminosos nem para dados roubados. Os resolvidos saem 30 dias depois.
-actualizado: 2026-11-30 08:05
+actualizado: 2026-11-30 19:42
 ataques:
+  - id: dwp-reino-unido
+    empresa: Department for Work and Pensions (DWP)
+    sector: Administração pública
+    pais: Reino Unido
+    regiao: europa
+    tipo: Tentativa de intrusão nos sistemas
+    detectado: 2026-11-26
+    resolvido:
+    estado: em-curso
+    autores: Desconhecidos
+    confirmado: sim
+    resumo: "O ministério britânico que paga pensões e apoios sociais desligou vários serviços depois de um ataque. As pensões continuam a ser pagas e não há sinais de roubo de dados pessoais."
+    noticias:
+      - hackers-atacam-ministerio-britanico-das-pensoes
+    fontes:
+      - nome: "SecurityWeek: UK's Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack"
+        url: https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/
+
+  - id: boston-scientific
+    empresa: Boston Scientific
+    sector: Saúde
+    pais: Estados Unidos
+    regiao: americas
+    tipo: Ataque informático com fuga de dados
+    detectado: 2026-11-30
+    resolvido:
+    estado: recuperacao
+    autores: Desconhecidos
+    confirmado: sim
+    resumo: "O ataque perturbou as operações da fabricante de aparelhos médicos em todo o mundo. A empresa está agora a avisar cerca de 177 mil pessoas de que os seus dados foram expostos."
+    noticias:
+      - ataque-a-boston-scientific-atinge-177-mil-pessoas
+    fontes:
+      - nome: "SecurityWeek: Boston Scientific Data Breach Exposes 177,000 People"
+        url: https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/
+      - nome: "BleepingComputer: Boston Scientific says cyberattack disrupted operations globally"
+        url: https://bleepingcomputer.com/news/security/boston-scientific-says-cyberattack-disrupted-operations-globally
+
+  - id: easydns
+    empresa: easyDNS
+    sector: Tecnologia
+    pais: Canadá
+    regiao: americas
+    tipo: Intrusão com roubo de chaves de acesso
+    detectado: 2026-11-30
+    resolvido:
+    estado: em-curso
+    autores: Desconhecidos
+    confirmado: sim
+    resumo: "A intrusão expôs chaves de acesso de clientes à nuvem da Amazon e senhas cifradas do e-mail easyMail. Já há relatos de uso indevido das chaves."
+    noticias:
+      - ataque-a-easydns-expoe-chaves-de-clientes
+    fontes:
+      - nome: "The Hacker News: easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported"
+        url: https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html
+
   - id: kenya-ecitizen
     empresa: eCitizen (portal de serviços públicos do Quénia)
     sector: Administração pública
