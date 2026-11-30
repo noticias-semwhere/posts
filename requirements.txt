@@ -1,4 +1,4 @@
 Markdown>=3.5
 PyYAML>=6.0
 Jinja2>=3.1
-playwright>=1.40
+playwright>=1.65.2
