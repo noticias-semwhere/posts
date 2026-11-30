@@ -85,7 +85,7 @@ jobs:
 
       - id: deploy
         if: steps.decidir.outputs.publicar == 'sim'
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
 
       - name: Marcar artigos como publicados no Notion
         if: steps.notion.outputs.pendentes == 'sim' && success()
