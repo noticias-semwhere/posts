@@ -2,7 +2,7 @@
 # Actualizado em cada edição pelas tarefas agendadas (página "dados/ataques" no Notion).
 # Regras: só ataques noticiados por meios credíveis ou confirmados pela empresa; nunca links
 # para sites de grupos criminosos nem para dados roubados. Os resolvidos saem 30 dias depois.
-actualizado: 2026-12-02 07:50
+actualizado: 2026-12-02 19:45
 ataques:
   - id: jera
     empresa: JERA
@@ -23,20 +23,23 @@ ataques:
         url: https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera/
 
   - id: canada-licencas-exportacao
-    empresa: Governo do Canadá (sistema de licenças de exportação militar)
+    empresa: Governo do Canadá (licenças de exportação militar e recrutamento da defesa)
     sector: Administração pública
     pais: Canadá
     regiao: americas
-    tipo: Intrusão com suspeita de uso de IA
+    tipo: Intrusão com roubo de documentos e uso de IA
     detectado: 2026-12-01
     resolvido:
-    estado: em-curso
+    estado: recuperacao
     autores: Desconhecidos
-    confirmado: nao
-    resumo: "Hackers invadiram o sistema que o Canadá usa para autorizar a exportação de material militar, que foi desligado. Suspeita-se que usaram ferramentas de IA."
+    confirmado: sim
+    resumo: "Hackers com ferramentas de IA chegaram a até 125 mil documentos e a dados de cerca de 4600 pessoas e entidades. Os serviços voltaram a 28 de Novembro, mas a investigação continua."
     noticias:
+      - ataque-ao-canada-atingiu-125-mil-documentos
       - hackers-invadem-sistema-de-exportacoes-do-canada
     fontes:
+      - nome: "Al Jazeera: Canada reveals 125,000 global affairs files were breached in cyberattacks"
+        url: https://aljazeera.com/news/2026/12/2/canada-reveals-125000-global-affairs-files-were-breached-in-cyberattacks
       - nome: "The Hacker News: Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack"
         url: https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html
 
