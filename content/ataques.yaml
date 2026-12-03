@@ -2,7 +2,7 @@
 # Actualizado em cada edição pelas tarefas agendadas (página "dados/ataques" no Notion).
 # Regras: só ataques noticiados por meios credíveis ou confirmados pela empresa; nunca links
 # para sites de grupos criminosos nem para dados roubados. Os resolvidos saem 30 dias depois.
-actualizado: 2026-12-03 07:43
+actualizado: 2026-12-03 19:48
 ataques:
   - id: osaic-wealth
     empresa: Osaic Wealth
@@ -379,10 +379,10 @@ ataques:
     tipo: Intrusão num servidor na nuvem
     detectado: 2026-11-16
     resolvido:
-    estado: em-curso
+    estado: recuperacao
     autores: Desconhecidos
     confirmado: sim
-    resumo: "Os e-mails continuam a ser filtrados, mas o painel de gestão, a API e a quarentena dos serviços de filtragem estão em baixo em três regiões. Não há provas de roubo de dados."
+    resumo: "Os e-mails continuaram a ser filtrados durante o ataque e a N-able já repôs o acesso aos serviços Mail Assure e SpamExperts. Não há provas de roubo de dados."
     noticias:
       - hackers-invadem-servidor-que-filtra-e-mails
     fontes:
@@ -390,6 +390,8 @@ ataques:
         url: https://www.n-able.com/blog/mail-assure-incident-update
       - nome: "The Hacker News: Hackers breach N-able cloud server, disrupting email security management across 3 regions"
         url: https://thehackernews.com/2026/11/n-able-confirms-hackers-accessed-cloud.html
+      - nome: "Gridinsoft: N-able Restores Mail Assure and SpamExperts Access After Security Incident"
+        url: https://blog.gridinsoft.com/nable-mail-assure-spamexperts-recovery/
 
   - id: imt-portugal
     empresa: Instituto da Mobilidade e dos Transportes (IMT)
