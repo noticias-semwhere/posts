@@ -2,8 +2,26 @@
 # Actualizado em cada edição pelas tarefas agendadas (página "dados/ataques" no Notion).
 # Regras: só ataques noticiados por meios credíveis ou confirmados pela empresa; nunca links
 # para sites de grupos criminosos nem para dados roubados. Os resolvidos saem 30 dias depois.
-actualizado: 2026-12-04 07:49
+actualizado: 2026-12-04 19:48
 ataques:
+  - id: accenture
+    empresa: Accenture
+    sector: Consultoria e tecnologia
+    pais: Irlanda
+    regiao: europa
+    tipo: Programa de resgate (ransomware) com roubo de dados
+    detectado: 2026-12-03
+    resolvido:
+    estado: em-curso
+    autores: INC (reivindicação)
+    confirmado: sim
+    resumo: "O grupo INC diz ter levado 35 GB de dados da Accenture. A consultora responde que o incidente se limita ao sistema usado para servir um único cliente, que não identificou."
+    noticias:
+      - hackers-dizem-ter-dados-da-accenture
+    fontes:
+      - nome: "SecurityWeek: Accenture Responds to INC Ransomware Group's Data Theft Claims"
+        url: https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/
+
   - id: foxconn
     empresa: Foxconn (Hon Hai Precision Industry)
     sector: Indústria electrónica
