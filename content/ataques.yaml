@@ -2,8 +2,26 @@
 # Actualizado em cada edição pelas tarefas agendadas (página "dados/ataques" no Notion).
 # Regras: só ataques noticiados por meios credíveis ou confirmados pela empresa; nunca links
 # para sites de grupos criminosos nem para dados roubados. Os resolvidos saem 30 dias depois.
-actualizado: 2026-12-03 19:48
+actualizado: 2026-12-04 07:49
 ataques:
+  - id: foxconn
+    empresa: Foxconn (Hon Hai Precision Industry)
+    sector: Indústria electrónica
+    pais: Taiwan
+    regiao: asia
+    tipo: Intrusão em servidores com pedido de resgate
+    detectado: 2026-12-02
+    resolvido:
+    estado: em-curso
+    autores: WhiteArmor (reivindicação)
+    confirmado: sim
+    resumo: "A Foxconn confirmou a entrada de hackers em alguns servidores e diz que as fábricas funcionam normalmente. O grupo WhiteArmor diz ter levado 55 GB de ficheiros e exige 15 milhões de dólares."
+    noticias:
+      - hackers-pedem-15-milhoes-a-foxconn
+    fontes:
+      - nome: "SecurityWeek: Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt"
+        url: https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/
+
   - id: osaic-wealth
     empresa: Osaic Wealth
     sector: Finanças
