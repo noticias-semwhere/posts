@@ -2,8 +2,26 @@
 # Actualizado em cada edição pelas tarefas agendadas (página "dados/ataques" no Notion).
 # Regras: só ataques noticiados por meios credíveis ou confirmados pela empresa; nunca links
 # para sites de grupos criminosos nem para dados roubados. Os resolvidos saem 30 dias depois.
-actualizado: 2026-12-05 07:47
+actualizado: 2026-12-05 19:49
 ataques:
+  - id: acquia
+    empresa: Acquia
+    sector: Tecnologia (alojamento de sites)
+    pais: Estados Unidos
+    regiao: americas
+    tipo: Intrusão com roubo de senhas e chaves de clientes
+    detectado: 2026-11-21
+    resolvido:
+    estado: recuperacao
+    autores: Desconhecidos
+    confirmado: sim
+    resumo: "Hackers podem ter copiado senhas, chaves e certificados guardados pelos clientes da plataforma de sites Drupal. Os principais serviços voltaram a 30 de Novembro e a empresa pede que todas as credenciais sejam trocadas."
+    noticias:
+      - ataque-a-acquia-poe-em-risco-senhas-de-sites
+    fontes:
+      - nome: "SecurityWeek: Acquia Data Breach Puts Customer Credentials at Risk"
+        url: https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/
+
   - id: doordash
     empresa: DoorDash
     sector: Entregas e comércio online
