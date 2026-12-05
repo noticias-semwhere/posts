@@ -2,8 +2,26 @@
 # Actualizado em cada edição pelas tarefas agendadas (página "dados/ataques" no Notion).
 # Regras: só ataques noticiados por meios credíveis ou confirmados pela empresa; nunca links
 # para sites de grupos criminosos nem para dados roubados. Os resolvidos saem 30 dias depois.
-actualizado: 2026-12-04 19:48
+actualizado: 2026-12-05 07:47
 ataques:
+  - id: doordash
+    empresa: DoorDash
+    sector: Entregas e comércio online
+    pais: Estados Unidos
+    regiao: americas
+    tipo: Intrusão com ferramentas de IA e fuga de dados
+    detectado: 2026-12-04
+    resolvido:
+    estado: recuperacao
+    autores: Desconhecidos
+    confirmado: sim
+    resumo: "Hackers com ferramentas de IA viram nomes, telefones e moradas de clientes e estafetas entre 22 de Outubro e 25 de Novembro. A empresa diz que travou a intrusão e que cartões e senhas ficaram a salvo."
+    noticias:
+      - ataque-com-ia-expoe-dados-da-doordash
+    fontes:
+      - nome: "SecurityWeek: DoorDash User Information Compromised in AI-Assisted Attack"
+        url: https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/
+
   - id: accenture
     empresa: Accenture
     sector: Consultoria e tecnologia
