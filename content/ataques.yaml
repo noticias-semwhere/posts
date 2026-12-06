@@ -2,8 +2,46 @@
 # Actualizado em cada edição pelas tarefas agendadas (página "dados/ataques" no Notion).
 # Regras: só ataques noticiados por meios credíveis ou confirmados pela empresa; nunca links
 # para sites de grupos criminosos nem para dados roubados. Os resolvidos saem 30 dias depois.
-actualizado: 2026-12-05 19:49
+actualizado: 2026-12-06 07:58
 ataques:
+  - id: american-bar-association
+    empresa: American Bar Association (ABA)
+    sector: Associação profissional (advogados)
+    pais: Estados Unidos
+    regiao: americas
+    tipo: Ataques com IA que deixaram o site em baixo
+    detectado: 2026-11-24
+    resolvido:
+    estado: em-curso
+    autores: Desconhecidos
+    confirmado: sim
+    resumo: "O site da maior associação de advogados dos EUA está fora do ar desde 24 de Novembro por causa de ataques feitos com IA. A ABA não diz se houve roubo de dados nem quando o site volta."
+    noticias:
+      - ataque-com-ia-tira-do-ar-site-de-advogados
+    fontes:
+      - nome: "The Record: American Bar Association website suffers extended outage due to AI attacks"
+        url: https://therecord.media/american-bar-extended-website-outage-ai-attacks
+      - nome: "BleepingComputer: American Bar Association battles AI-powered cyberattack"
+        url: https://bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack
+
+  - id: porto-de-roterdao
+    empresa: Autoridade Portuária de Roterdão
+    sector: Transportes (portos)
+    pais: Países Baixos
+    regiao: europa
+    tipo: Intrusão com roubo de dados de funcionários
+    detectado: 2026-11-30
+    resolvido:
+    estado: em-curso
+    autores: Desconhecidos
+    confirmado: sim
+    resumo: "Hackers levaram nomes, cargos, telefones e e-mails de trabalho de funcionários da entidade que gere o maior porto da Europa. O tráfego de navios não foi afectado e a investigação continua."
+    noticias:
+      - porque-os-hackers-querem-os-contactos-da-empresa
+    fontes:
+      - nome: "BleepingComputer: Port of Rotterdam Authority investigates data breach exposing employee info"
+        url: https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/
+
   - id: acquia
     empresa: Acquia
     sector: Tecnologia (alojamento de sites)
