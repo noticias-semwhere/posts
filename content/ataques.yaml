@@ -2,7 +2,7 @@
 # Actualizado em cada edição pelas tarefas agendadas (página "dados/ataques" no Notion).
 # Regras: só ataques noticiados por meios credíveis ou confirmados pela empresa; nunca links
 # para sites de grupos criminosos nem para dados roubados. Os resolvidos saem 30 dias depois.
-actualizado: 2026-12-07 07:48
+actualizado: 2026-12-07 20:05
 ataques:
   - id: woolworths
     empresa: Woolworths Group
@@ -197,15 +197,17 @@ ataques:
     tipo: Tentativa de intrusão nos sistemas
     detectado: 2026-11-26
     resolvido:
-    estado: em-curso
+    estado: recuperacao
     autores: Desconhecidos
     confirmado: sim
-    resumo: "O ministério britânico que paga pensões e apoios sociais desligou vários serviços depois de um ataque. As pensões continuam a ser pagas e não há sinais de roubo de dados pessoais."
+    resumo: "O ministério britânico que paga pensões e apoios sociais desligou vários serviços depois de um ataque. O portal do Universal Credit voltou a 2 de Dezembro e as pensões continuaram a ser pagas."
     noticias:
       - hackers-atacam-ministerio-britanico-das-pensoes
     fontes:
       - nome: "SecurityWeek: UK's Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack"
         url: https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/
+      - nome: "The Star: UK pensions department says online platform for key benefit service back online after cyberattack"
+        url: https://www.thestar.com.my/tech/tech-news/2026/12/02/uk-pensions-department-says-online-platform-for-key-benefit-service-back-online-after-cyberattack
 
   - id: boston-scientific
     empresa: Boston Scientific
