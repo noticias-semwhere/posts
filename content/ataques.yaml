@@ -2,8 +2,26 @@
 # Actualizado em cada edição pelas tarefas agendadas (página "dados/ataques" no Notion).
 # Regras: só ataques noticiados por meios credíveis ou confirmados pela empresa; nunca links
 # para sites de grupos criminosos nem para dados roubados. Os resolvidos saem 30 dias depois.
-actualizado: 2026-12-06 07:58
+actualizado: 2026-12-07 07:48
 ataques:
+  - id: woolworths
+    empresa: Woolworths Group
+    sector: Comércio (supermercados)
+    pais: Austrália
+    regiao: oceania
+    tipo: Intrusão com roubo de dados de clientes
+    detectado: 2026-12-04
+    resolvido:
+    estado: em-curso
+    autores: Desconhecidos
+    confirmado: sim
+    resumo: "Hackers entraram numa base com cerca de 14 milhões de registos de clientes australianos, com nomes, moradas e telefones. Cartões e senhas ficaram a salvo e o sistema atacado continua desligado."
+    noticias:
+      - ataque-expoe-dados-de-14-milhoes-de-australianos
+    fontes:
+      - nome: "BleepingComputer: Woolworths discloses data breach affecting 14 million Australians"
+        url: https://bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians
+
   - id: american-bar-association
     empresa: American Bar Association (ABA)
     sector: Associação profissional (advogados)
