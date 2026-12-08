@@ -2,8 +2,62 @@
 # Actualizado em cada edição pelas tarefas agendadas (página "dados/ataques" no Notion).
 # Regras: só ataques noticiados por meios credíveis ou confirmados pela empresa; nunca links
 # para sites de grupos criminosos nem para dados roubados. Os resolvidos saem 30 dias depois.
-actualizado: 2026-12-08 10:05
+actualizado: 2026-12-08 20:05
 ataques:
+  - id: lg-energy-solution
+    empresa: LG Energy Solution
+    sector: Indústria (baterias)
+    pais: Coreia do Sul
+    regiao: asia
+    tipo: Ataque informático externo que parou fábricas
+    detectado: 2026-12-06
+    resolvido:
+    estado: recuperacao
+    autores: Desconhecidos
+    confirmado: sim
+    resumo: "A fabricante de baterias da Tesla e da GM desligou os sistemas das fábricas em todo o mundo depois de um ataque detectado no domingo. Sete das 15 unidades já voltaram a produzir."
+    noticias:
+      - ataque-para-fabricas-de-baterias-da-lg
+    fontes:
+      - nome: "Menos Fios: LG retoma produção em sete fábricas após ataque cibernético"
+        url: https://www.menosfios.com/lg-retoma-producao-em-sete-fabricas-apos-ataque-cibernetico/
+
+  - id: fortra
+    empresa: Fortra (Cobalt Strike)
+    sector: Tecnologia (segurança informática)
+    pais: Estados Unidos
+    regiao: americas
+    tipo: Incidente de segurança feito com IA
+    detectado: 2026-12-08
+    resolvido:
+    estado: em-curso
+    autores: Desconhecidos
+    confirmado: sim
+    resumo: "A Fortra desligou o servidor de downloads do Cobalt Strike e outros serviços e cancelou todas as licenças. Diz que os dados dos clientes e os pacotes de instalação não foram afectados."
+    noticias:
+      - ataque-com-ia-atinge-empresa-de-seguranca-fortra
+    fontes:
+      - nome: "The Hacker News: Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack"
+        url: https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html
+
+  - id: hashicorp
+    empresa: HashiCorp
+    sector: Tecnologia (programas para servidores)
+    pais: Estados Unidos
+    regiao: americas
+    tipo: Ataque à cadeia de produção de programas com roubo de chaves
+    detectado: 2026-12-07
+    resolvido:
+    estado: em-curso
+    autores: Desconhecidos
+    confirmado: sim
+    resumo: "Hackers usaram contas automáticas da empresa para levar senhas e chaves de vários projectos, incluindo chaves de assinatura. A HashiCorp pede que se parem as actualizações automáticas do Terraform e do Vault."
+    noticias:
+      - hackers-roubam-chaves-da-hashicorp
+    fontes:
+      - nome: "The Hacker News: HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack"
+        url: https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html
+
   - id: institutos-superiores-angola
     empresa: Universidade Óscar Ribas, ISPEKA e ISPAJ
     sector: Educação (ensino superior)
