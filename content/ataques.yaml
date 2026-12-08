@@ -2,8 +2,26 @@
 # Actualizado em cada edição pelas tarefas agendadas (página "dados/ataques" no Notion).
 # Regras: só ataques noticiados por meios credíveis ou confirmados pela empresa; nunca links
 # para sites de grupos criminosos nem para dados roubados. Os resolvidos saem 30 dias depois.
-actualizado: 2026-12-08 07:50
+actualizado: 2026-12-08 10:05
 ataques:
+  - id: institutos-superiores-angola
+    empresa: Universidade Óscar Ribas, ISPEKA e ISPAJ
+    sector: Educação (ensino superior)
+    pais: Angola
+    regiao: africa
+    tipo: Sites alterados por hackers, com alegado roubo de dados
+    detectado: 2026-12-05
+    resolvido:
+    estado: em-curso
+    autores: Tokyo 003 e Team Tokyo (reivindicação)
+    confirmado: nao
+    resumo: "Grupos que se identificam como Tokyo deixaram a mensagem «Sistema Hackeado» nos sites de três instituições de ensino superior e dizem ter levado dados. As instituições ainda não comentaram."
+    noticias:
+      - hackers-atacam-sites-de-tres-institutos-angolanos
+    fontes:
+      - nome: "Portal de TI: Hackers reivindicam ataques contra Universidade Óscar Ribas e os institutos ISPAJ e ISPEKA"
+        url: https://pti.ao/hackers-reivindicam-ataques-contra-universidade-oscar-ribas-e-os-institutos-ispaj-e-ispeka/
+
   - id: nrg-energy
     empresa: NRG Energy
     sector: Energia (electricidade e gás)
