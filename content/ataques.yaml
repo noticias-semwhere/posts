@@ -2,8 +2,62 @@
 # Actualizado em cada edição pelas tarefas agendadas (página "dados/ataques" no Notion).
 # Regras: só ataques noticiados por meios credíveis ou confirmados pela empresa; nunca links
 # para sites de grupos criminosos nem para dados roubados. Os resolvidos saem 30 dias depois.
-actualizado: 2026-12-09 07:50
+actualizado: 2026-12-09 19:50
 ataques:
+  - id: principal-financial
+    empresa: Principal Financial Group
+    sector: Finanças (seguros, poupanças e reformas)
+    pais: Estados Unidos
+    regiao: americas
+    tipo: Intrusão que obrigou a desligar todos os sistemas
+    detectado: 2026-12-02
+    resolvido:
+    estado: recuperacao
+    autores: Desconhecidos
+    confirmado: sim
+    resumo: "A empresa, com 83 milhões de clientes, desligou o site, a app e as linhas de apoio depois de detectar actividade suspeita. Diz que está a repor os sistemas e que não encontrou dados de clientes afectados."
+    noticias:
+      - ataque-deixa-clientes-da-principal-sem-acesso
+    fontes:
+      - nome: "BleepingComputer: Principal Financial Group cyberattack forces systems offline"
+        url: https://bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline
+
+  - id: australia-post
+    empresa: Australia Post (correios da Austrália)
+    sector: Correios e entregas
+    pais: Austrália
+    regiao: oceania
+    tipo: Intrusão com roubo de dados de clientes e funcionários
+    detectado: 2026-12-04
+    resolvido:
+    estado: recuperacao
+    autores: Desconhecidos
+    confirmado: sim
+    resumo: "Hackers viram nomes, moradas e e-mails de cerca de 5 milhões de clientes e dados de 335 mil funcionários. A empresa diz que o ataque foi contido e que cartões e contas bancárias ficaram a salvo."
+    noticias:
+      - fuga-nos-correios-australianos-atinge-5-3-milhoes
+    fontes:
+      - nome: "SecurityWeek: Australia Post Data Breach Impacts 5.3 Million People"
+        url: https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/
+
+  - id: liberty-mutual
+    empresa: Liberty Mutual (fornecedor da app de sinistros)
+    sector: Seguros
+    pais: Estados Unidos
+    regiao: americas
+    tipo: Roubo de dados num fornecedor, com ameaça de divulgação
+    detectado: 2026-12-04
+    resolvido:
+    estado: em-curso
+    autores: Redwire (reivindicação)
+    confirmado: sim
+    resumo: "O grupo Redwire diz ter publicado 165 mil registos e 257 mil fotos de casas de clientes. A seguradora confirma um incidente num fornecedor da sua app e cortou-lhe o acesso."
+    noticias:
+      - hackers-divulgam-fotos-de-casas-de-clientes
+    fontes:
+      - nome: "BleepingComputer: Liberty Mutual investigates data breach after hackers email customers"
+        url: https://bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers
+
   - id: transnet
     empresa: Transnet (terminais de contentores de Durban)
     sector: Transportes (portos)
