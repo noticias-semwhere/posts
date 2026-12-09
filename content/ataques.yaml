@@ -2,8 +2,48 @@
 # Actualizado em cada edição pelas tarefas agendadas (página "dados/ataques" no Notion).
 # Regras: só ataques noticiados por meios credíveis ou confirmados pela empresa; nunca links
 # para sites de grupos criminosos nem para dados roubados. Os resolvidos saem 30 dias depois.
-actualizado: 2026-12-08 20:05
+actualizado: 2026-12-09 07:50
 ataques:
+  - id: transnet
+    empresa: Transnet (terminais de contentores de Durban)
+    sector: Transportes (portos)
+    pais: África do Sul
+    regiao: africa
+    tipo: Programa malicioso que parou terminais de contentores
+    detectado: 2026-12-04
+    resolvido:
+    estado: recuperacao
+    autores: Desconhecidos
+    confirmado: sim
+    resumo: "Um programa malicioso parou cinco terminais de contentores em Durban, o porto mais movimentado do país. A Transnet diz que a ameaça foi contida e está a reabrir os terminais dois de cada vez."
+    noticias:
+      - ataque-para-cinco-terminais-do-porto-de-durban
+    fontes:
+      - nome: "SecurityWeek: South Africa's Ports Operator Races to Restore Container Terminal Operations After Cyberattack"
+        url: https://www.securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack/
+      - nome: "EWN: Transnet declares force majeure after cyberattack disrupts five container terminals"
+        url: https://www.ewn.co.za/transnet-port-terminals-declares-force-majeure-after-cyberattack-disrupts-five-container-terminals/
+
+  - id: nestle
+    empresa: Nestlé
+    sector: Indústria alimentar
+    pais: Suíça
+    regiao: europa
+    tipo: Alegado roubo de dados com pedido de resgate
+    detectado: 2026-12-07
+    resolvido:
+    estado: em-curso
+    autores: Emperador (reivindicação)
+    confirmado: nao
+    resumo: "O grupo Emperador diz ter levado 51 GB de ficheiros e exige 80 milhões de dólares em moedas digitais. A Nestlé investiga indícios de um incidente e diz que as operações seguem normais."
+    noticias:
+      - hackers-pedem-80-milhoes-de-dolares-a-nestle
+    fontes:
+      - nome: "BNN Bloomberg: Nestle probing possible cyberattack after hackers demand US$80M"
+        url: https://www.bnnbloomberg.ca/business/company-news/2026/12/07/nestle-probing-possible-cyberattack-after-hackers-demand-us80m/
+      - nome: "SecurityWeek: Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft"
+        url: https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/
+
   - id: lg-energy-solution
     empresa: LG Energy Solution
     sector: Indústria (baterias)
