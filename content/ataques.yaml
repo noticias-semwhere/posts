@@ -2,7 +2,7 @@
 # Actualizado em cada edição pelas tarefas agendadas (página "dados/ataques" no Notion).
 # Regras: só ataques noticiados por meios credíveis ou confirmados pela empresa; nunca links
 # para sites de grupos criminosos nem para dados roubados. Os resolvidos saem 30 dias depois.
-actualizado: 2026-12-10 07:50
+actualizado: 2026-12-10 19:47
 ataques:
   - id: munich-re
     empresa: Munich Re (com a ERGO e a MEAG)
@@ -178,13 +178,16 @@ ataques:
     tipo: Sites alterados por hackers, com alegado roubo de dados
     detectado: 2026-12-05
     resolvido:
-    estado: em-curso
+    estado: recuperacao
     autores: Tokyo 003 e Team Tokyo (reivindicação)
-    confirmado: nao
-    resumo: "Grupos que se identificam como Tokyo deixaram a mensagem «Sistema Hackeado» nos sites de três instituições de ensino superior e dizem ter levado dados. As instituições ainda não comentaram."
+    confirmado: sim
+    resumo: "A Universidade Óscar Ribas confirma o ataque de 5 de Dezembro ao site, mas diz que nenhuns dados foram comprometidos e que o portal está a ser reposto. O ISPEKA e o ISPAJ ainda não comentaram."
     noticias:
+      - universidade-oscar-ribas-nega-roubo-de-dados
       - hackers-atacam-sites-de-tres-institutos-angolanos
     fontes:
+      - nome: "Menos Fios: Universidade Óscar Ribas esclarece tentativa de ataque cibernético ao seu portal institucional"
+        url: https://www.menosfios.com/universidade-oscar-ribas-esclarece-tentativa-de-ataque-cibernetico-ao-seu-portal-institucional/
       - nome: "Portal de TI: Hackers reivindicam ataques contra Universidade Óscar Ribas e os institutos ISPAJ e ISPEKA"
         url: https://pti.ao/hackers-reivindicam-ataques-contra-universidade-oscar-ribas-e-os-institutos-ispaj-e-ispeka/
 
