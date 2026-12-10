@@ -2,8 +2,26 @@
 # Actualizado em cada edição pelas tarefas agendadas (página "dados/ataques" no Notion).
 # Regras: só ataques noticiados por meios credíveis ou confirmados pela empresa; nunca links
 # para sites de grupos criminosos nem para dados roubados. Os resolvidos saem 30 dias depois.
-actualizado: 2026-12-09 19:50
+actualizado: 2026-12-10 07:50
 ataques:
+  - id: munich-re
+    empresa: Munich Re (com a ERGO e a MEAG)
+    sector: Seguros e resseguros
+    pais: Alemanha
+    regiao: europa
+    tipo: Ataques que obrigaram a desligar os sistemas ligados à Internet
+    detectado: 2026-12-07
+    resolvido:
+    estado: em-curso
+    autores: Desconhecidos
+    confirmado: sim
+    resumo: "Depois de ataques a várias empresas do grupo, a resseguradora desligou em todo o mundo os sistemas ligados à Internet. Está a repor os serviços por fases e ainda verifica se houve roubo de dados de clientes."
+    noticias:
+      - ataques-obrigam-gigante-dos-seguros-a-desligar-se
+    fontes:
+      - nome: "SecurityWeek: Cyberattacks Hit Several Munich Re Group Companies"
+        url: https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/
+
   - id: principal-financial
     empresa: Principal Financial Group
     sector: Finanças (seguros, poupanças e reformas)
