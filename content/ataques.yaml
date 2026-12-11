@@ -2,8 +2,82 @@
 # Actualizado em cada edição pelas tarefas agendadas (página "dados/ataques" no Notion).
 # Regras: só ataques noticiados por meios credíveis ou confirmados pela empresa; nunca links
 # para sites de grupos criminosos nem para dados roubados. Os resolvidos saem 30 dias depois.
-actualizado: 2026-12-10 19:47
+actualizado: 2026-12-11 19:40
 ataques:
+  - id: eua-subsidios-desemprego
+    empresa: Sistemas de subsídio de desemprego de 17 estados dos EUA
+    sector: Administração pública
+    pais: Estados Unidos
+    regiao: americas
+    tipo: Ataques com IA para pedir apoios falsos e desviar pagamentos
+    detectado: 2026-12-04
+    resolvido:
+    estado: em-curso
+    autores: Desconhecidos
+    confirmado: sim
+    resumo: "Ataques que parecem usar IA atingiram os sistemas de subsídio de desemprego de pelo menos 17 estados, e sete desligaram os portais. Houve pedidos em nome de pessoas falecidas e mudanças estranhas de contas bancárias."
+    noticias:
+      - ataques-com-ia-atingem-17-estados-dos-eua
+    fontes:
+      - nome: "SecurityWeek (AP): AI Attacks Hit at Least 17 States' Unemployment Systems and 7 Take Portals Offline, AP Source Says"
+        url: https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/
+
+  - id: avant
+    empresa: Avant
+    sector: Finanças (empréstimos pela Internet)
+    pais: Estados Unidos
+    regiao: americas
+    tipo: Fuga de dados pessoais e financeiros
+    detectado: 2026-12-08
+    resolvido:
+    estado: em-curso
+    autores: Desconhecidos
+    confirmado: sim
+    resumo: "A empresa de empréstimos pela Internet está a avisar quase 11 milhões de pessoas de que dados pessoais e financeiros foram expostos. Ainda não explicou como os atacantes entraram."
+    noticias:
+      - fuga-na-avant-atinge-quase-11-milhoes
+    fontes:
+      - nome: "SecurityWeek: Avant Data Breach Impacts Close to 11 Million People"
+        url: https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/
+      - nome: "CyberInsider: Avant data breach exposes personal and financial information of 11 million people"
+        url: https://cyberinsider.com/avant-data-breach-11-million-people-personal-financial-information/
+
+  - id: fbi-portal-emprego
+    empresa: FBI, portal de candidaturas a emprego
+    sector: Polícia
+    pais: Estados Unidos
+    regiao: americas
+    tipo: Intrusão com roubo de dados de candidatos
+    detectado: 2026-12-11
+    resolvido:
+    estado: em-curso
+    autores: Desconhecidos
+    confirmado: nao
+    resumo: "Hackers chegaram a dados pessoais de pelo menos 100 mil candidatos a emprego no FBI, segundo um congressista dos EUA. Não se sabe quem foi nem que dados exactos foram levados."
+    noticias:
+      - ataque-a-site-de-emprego-do-fbi-expoe-dados
+    fontes:
+      - nome: "SecurityWeek: Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says"
+        url: https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/
+
+  - id: github
+    empresa: GitHub
+    sector: Tecnologia (plataforma de código)
+    pais: Estados Unidos
+    regiao: americas
+    tipo: Intrusão por um complemento malicioso com roubo de projectos internos
+    detectado: 2026-05-18
+    resolvido: 2026-05-23
+    estado: resolvido
+    autores: TeamPCP (reivindicação)
+    confirmado: sim
+    resumo: "A GitHub concluiu que o ataque de Maio levou cerca de 4300 projectos internos, alguns com nomes e contactos de clientes empresariais. Diz que travou o ataque a 23 de Maio e já avisou os clientes afectados."
+    noticias:
+      - github-confirma-roubo-de-dados-de-clientes
+    fontes:
+      - nome: "SecurityWeek: GitHub Confirms Customer Data Stolen in May Cyberattack"
+        url: https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/
+
   - id: munich-re
     empresa: Munich Re (com a ERGO e a MEAG)
     sector: Seguros e resseguros
@@ -12,15 +86,17 @@ ataques:
     tipo: Ataques que obrigaram a desligar os sistemas ligados à Internet
     detectado: 2026-12-07
     resolvido:
-    estado: em-curso
+    estado: recuperacao
     autores: Desconhecidos
     confirmado: sim
-    resumo: "Depois de ataques a várias empresas do grupo, a resseguradora desligou em todo o mundo os sistemas ligados à Internet. Está a repor os serviços por fases e ainda verifica se houve roubo de dados de clientes."
+    resumo: "Depois de ataques a várias empresas do grupo, a resseguradora desligou em todo o mundo os sistemas ligados à Internet. Já começou a repor os serviços online por fases, mas na ERGO ainda há falhas."
     noticias:
       - ataques-obrigam-gigante-dos-seguros-a-desligar-se
     fontes:
       - nome: "SecurityWeek: Cyberattacks Hit Several Munich Re Group Companies"
         url: https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/
+      - nome: "Munich Re: Munich Re Group begins restoring online services"
+        url: https://www.munichre.com/en/company/media-relations/statements/2026/statement-2026-12-07.html
 
   - id: principal-financial
     empresa: Principal Financial Group
@@ -101,20 +177,23 @@ ataques:
     sector: Indústria alimentar
     pais: Suíça
     regiao: europa
-    tipo: Alegado roubo de dados com pedido de resgate
+    tipo: Roubo de dados com pedido de resgate
     detectado: 2026-12-07
     resolvido:
     estado: em-curso
     autores: Emperador (reivindicação)
-    confirmado: nao
-    resumo: "O grupo Emperador diz ter levado 51 GB de ficheiros e exige 80 milhões de dólares em moedas digitais. A Nestlé investiga indícios de um incidente e diz que as operações seguem normais."
+    confirmado: sim
+    resumo: "A Nestlé confirmou que hackers viram dados de funcionários e consumidores, depois de dois grupos reivindicarem o ataque. O grupo Emperador exige 80 milhões de dólares em moedas digitais."
     noticias:
+      - nestle-confirma-acesso-a-dados-de-clientes
       - hackers-pedem-80-milhoes-de-dolares-a-nestle
     fontes:
+      - nome: "SecurityWeek: Nestle Confirms Hackers Accessed Employee and Consumer Data"
+        url: https://www.securityweek.com/nestle-confirms-hackers-accessed-employee-and-consumer-data/
+      - nome: "BleepingComputer: Nestlé investigates cyberattack claimed by two hacking groups"
+        url: https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/
       - nome: "BNN Bloomberg: Nestle probing possible cyberattack after hackers demand US$80M"
         url: https://www.bnnbloomberg.ca/business/company-news/2026/12/07/nestle-probing-possible-cyberattack-after-hackers-demand-us80m/
-      - nome: "SecurityWeek: Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft"
-        url: https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/
 
   - id: lg-energy-solution
     empresa: LG Energy Solution
