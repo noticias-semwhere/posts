@@ -2,7 +2,7 @@
 # Actualizado em cada edição pelas tarefas agendadas (página "dados/ataques" no Notion).
 # Regras: só ataques noticiados por meios credíveis ou confirmados pela empresa; nunca links
 # para sites de grupos criminosos nem para dados roubados. Os resolvidos saem 30 dias depois.
-actualizado: 2026-12-11 19:40
+actualizado: 2026-12-12 19:37
 ataques:
   - id: eua-subsidios-desemprego
     empresa: Sistemas de subsídio de desemprego de 17 estados dos EUA
@@ -202,14 +202,16 @@ ataques:
     regiao: asia
     tipo: Ataque informático externo que parou fábricas
     detectado: 2026-12-06
-    resolvido:
-    estado: recuperacao
+    resolvido: 2026-12-09
+    estado: resolvido
     autores: Desconhecidos
     confirmado: sim
-    resumo: "A fabricante de baterias da Tesla e da GM desligou os sistemas das fábricas em todo o mundo depois de um ataque detectado no domingo. Sete das 15 unidades já voltaram a produzir."
+    resumo: "A fabricante de baterias da Tesla e da GM desligou as fábricas em todo o mundo depois de um ataque detectado a 6 de Dezembro. Três dias depois, todas as unidades tinham voltado a produzir."
     noticias:
       - ataque-para-fabricas-de-baterias-da-lg
     fontes:
+      - nome: "Digital Today: LG Energy Solution fully restarts global production facilities three days after cyber attack"
+        url: https://digitaltoday.co.kr/en/view/137381/lg-energy-solution-fully-restarts-global-production-facilities-three-days-after-cyber-attack
       - nome: "Menos Fios: LG retoma produção em sete fábricas após ataque cibernético"
         url: https://www.menosfios.com/lg-retoma-producao-em-sete-fabricas-apos-ataque-cibernetico/
 
@@ -236,16 +238,19 @@ ataques:
     sector: Tecnologia (programas para servidores)
     pais: Estados Unidos
     regiao: americas
-    tipo: Ataque à cadeia de produção de programas com roubo de chaves
+    tipo: Ataque à cadeia de produção de programas e intrusão no serviço HCP Terraform
     detectado: 2026-12-07
     resolvido:
     estado: em-curso
     autores: Desconhecidos
     confirmado: sim
-    resumo: "Hackers usaram contas automáticas da empresa para levar senhas e chaves de vários projectos, incluindo chaves de assinatura. A HashiCorp pede que se parem as actualizações automáticas do Terraform e do Vault."
+    resumo: "A HashiCorp confirmou que o ataque ao HCP Terraform atingiu um pequeno grupo de clientes, já avisados. O serviço está parado desde 9 de Dezembro e ainda não tem data de regresso."
     noticias:
+      - ataque-deixa-servico-da-hashicorp-fora-do-ar
       - hackers-roubam-chaves-da-hashicorp
     fontes:
+      - nome: "The Hacker News: HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline"
+        url: https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html
       - nome: "The Hacker News: HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack"
         url: https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html
 
