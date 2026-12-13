@@ -2,8 +2,26 @@
 # Actualizado em cada edição pelas tarefas agendadas (página "dados/ataques" no Notion).
 # Regras: só ataques noticiados por meios credíveis ou confirmados pela empresa; nunca links
 # para sites de grupos criminosos nem para dados roubados. Os resolvidos saem 30 dias depois.
-actualizado: 2026-12-12 19:37
+actualizado: 2026-12-13 07:40
 ataques:
+  - id: us-cyber-command
+    empresa: Comando Cibernético dos EUA (USCYBERCOM)
+    sector: Defesa
+    pais: Estados Unidos
+    regiao: americas
+    tipo: Intrusão em redes internas
+    detectado: 2026-12-10
+    resolvido:
+    estado: em-curso
+    autores: Desconhecidos
+    confirmado: nao
+    resumo: "Hackers entraram em duas redes internas do comando militar que defende os EUA na Internet, revelou a NBC News. Não se sabe quem foi nem que informação foi vista, e o Pentágono não comentou."
+    noticias:
+      - hackers-invadem-redes-militares-dos-eua
+    fontes:
+      - nome: "BleepingComputer: Hackers reportedly breach US Cyber Command, target Pentagon"
+        url: https://bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon
+
   - id: eua-subsidios-desemprego
     empresa: Sistemas de subsídio de desemprego de 17 estados dos EUA
     sector: Administração pública
