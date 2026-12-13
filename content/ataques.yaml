@@ -2,8 +2,26 @@
 # Actualizado em cada edição pelas tarefas agendadas (página "dados/ataques" no Notion).
 # Regras: só ataques noticiados por meios credíveis ou confirmados pela empresa; nunca links
 # para sites de grupos criminosos nem para dados roubados. Os resolvidos saem 30 dias depois.
-actualizado: 2026-12-13 07:40
+actualizado: 2026-12-13 19:55
 ataques:
+  - id: latitude-sh
+    empresa: Latitude.sh (grupo Megaport)
+    sector: Tecnologia (aluguer de servidores na nuvem)
+    pais: Austrália
+    regiao: oceania
+    tipo: Intrusão na plataforma com acesso a servidores de clientes
+    detectado: 2026-12-08
+    resolvido:
+    estado: em-curso
+    autores: Desconhecidos
+    confirmado: sim
+    resumo: "Hackers chegaram a uma base de dados interna e entraram em 20 servidores de clientes, cinco dos quais ficaram comprometidos. A 9 de Dezembro, as máquinas virtuais dos clientes ainda não tinham sido repostas."
+    noticias:
+      - o-que-acontece-quando-a-nuvem-e-atacada
+    fontes:
+      - nome: "BleepingComputer: Bare metal host Latitude.sh breach led to customer server hacks"
+        url: https://bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks
+
   - id: us-cyber-command
     empresa: Comando Cibernético dos EUA (USCYBERCOM)
     sector: Defesa
