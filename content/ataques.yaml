@@ -2,8 +2,68 @@
 # Actualizado em cada edição pelas tarefas agendadas (página "dados/ataques" no Notion).
 # Regras: só ataques noticiados por meios credíveis ou confirmados pela empresa; nunca links
 # para sites de grupos criminosos nem para dados roubados. Os resolvidos saem 30 dias depois.
-actualizado: 2026-12-13 19:55
+actualizado: 2026-12-14 07:40
 ataques:
+  - id: ministerio-interior-chequia
+    empresa: Ministério do Interior da Chéquia
+    sector: Administração pública
+    pais: Chéquia
+    regiao: europa
+    tipo: Ataque que obrigou a desligar toda a rede informática
+    detectado: 2026-12-11
+    resolvido:
+    estado: em-curso
+    autores: Desconhecidos
+    confirmado: sim
+    resumo: "O ministério desligou toda a rede depois de um ataque «muito sério», parando o portal do cidadão, a app de identidade digital e os pedidos de documentos. O ministro diz que a rapidez evitou o roubo de dados."
+    noticias:
+      - ataque-desliga-servicos-do-governo-checo
+    fontes:
+      - nome: "BleepingComputer: Czech government shuts down IT systems to contain cyberattack"
+        url: https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/
+      - nome: "The Record: Cyberattack hits Czech interior ministry"
+        url: https://therecord.media/cyberattack-hits-czech-interior-ministry
+
+  - id: apexx-ryanair
+    empresa: APEXX (pagamentos da Ryanair)
+    sector: Finanças (processamento de pagamentos)
+    pais: Reino Unido
+    regiao: europa
+    tipo: Intrusão num fornecedor com fuga de dados de passageiros
+    detectado: 2026-12-03
+    resolvido:
+    estado: recuperacao
+    autores: Desconhecidos
+    confirmado: sim
+    resumo: "Hackers viram nomes, contactos e códigos de reserva de cerca de 500 mil passageiros da Ryanair na base da APEXX. A APEXX diz que o ataque foi contido e a Ryanair suspendeu os pagamentos por esta empresa."
+    noticias:
+      - fuga-expoe-dados-de-500-mil-clientes-ryanair
+    fontes:
+      - nome: "BleepingComputer: Ryanair data breach at payment provider impacts 500,000 passengers"
+        url: https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/
+      - nome: "Irish Examiner: Personal details of 500,000 Ryanair passengers exposed in breach"
+        url: https://www.irishexaminer.com/news/arid-41949574.html
+
+  - id: origin-energy-1bill
+    empresa: Origin Energy (1Bill)
+    sector: Energia (electricidade e gás)
+    pais: Austrália
+    regiao: oceania
+    tipo: Acesso indevido aos sistemas de clientes
+    detectado: 2026-12-14
+    resolvido:
+    estado: em-curso
+    autores: Desconhecidos
+    confirmado: sim
+    resumo: "A eléctrica detectou acessos indevidos à 1Bill, a sua app de gestão de contas da casa, e desligou-a por precaução. Ainda não diz que dados foram vistos nem quando o serviço volta."
+    noticias:
+      - ataque-obriga-electrica-australiana-a-desligar-app
+    fontes:
+      - nome: "GBHackers: Origin Energy Confirms Cyberattack on 1Bill, Takes Customer Systems Offline"
+        url: https://gbhackers.com/origin-energy-confirms-cyberattack
+      - nome: "Cyber Security News: Origin Energy Investigates Cyberattack After Unauthorized Access to Household Bill Management"
+        url: https://cybersecuritynews.com/origin-energy1bill-cyberattack
+
   - id: latitude-sh
     empresa: Latitude.sh (grupo Megaport)
     sector: Tecnologia (aluguer de servidores na nuvem)
