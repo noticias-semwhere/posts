@@ -2,8 +2,26 @@
 # Actualizado em cada edição pelas tarefas agendadas (página "dados/ataques" no Notion).
 # Regras: só ataques noticiados por meios credíveis ou confirmados pela empresa; nunca links
 # para sites de grupos criminosos nem para dados roubados. Os resolvidos saem 30 dias depois.
-actualizado: 2026-12-14 07:40
+actualizado: 2026-12-14 19:39
 ataques:
+  - id: etherscan
+    empresa: Etherscan
+    sector: Moedas digitais (consulta da rede Ethereum)
+    pais: Estados Unidos
+    regiao: americas
+    tipo: Invasão de servidores através de falhas do ASP.NET e do IIS
+    detectado: 2026-12-14
+    resolvido:
+    estado: em-curso
+    autores: Desconhecidos
+    confirmado: sim
+    resumo: "A Etherscan diz que hackers invadiram alguns servidores aproveitando falhas da Microsoft no ASP.NET e no IIS. A empresa está a aplicar correcções e a trocar as chaves de acesso."
+    noticias:
+      - hackers-entram-em-servidores-da-etherscan
+    fontes:
+      - nome: "The Hacker News: Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers"
+        url: https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html
+
   - id: ministerio-interior-chequia
     empresa: Ministério do Interior da Chéquia
     sector: Administração pública
@@ -111,12 +129,15 @@ ataques:
     estado: em-curso
     autores: Desconhecidos
     confirmado: sim
-    resumo: "Ataques que parecem usar IA atingiram os sistemas de subsídio de desemprego de pelo menos 17 estados, e sete desligaram os portais. Houve pedidos em nome de pessoas falecidas e mudanças estranhas de contas bancárias."
+    resumo: "Ataques com IA atingiram sistemas de subsídio de desemprego e salários em pelo menos 17 estados, e Maryland declarou emergência. Trump ordenou uma revisão da cibersegurança federal a 11 de Dezembro."
     noticias:
+      - trump-manda-rever-defesas-apos-ataques
       - ataques-com-ia-atingem-17-estados-dos-eua
     fontes:
       - nome: "SecurityWeek (AP): AI Attacks Hit at Least 17 States' Unemployment Systems and 7 Take Portals Offline, AP Source Says"
         url: https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/
+      - nome: "SecurityWeek: Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States"
+        url: https://www.securityweek.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states/
 
   - id: avant
     empresa: Avant
