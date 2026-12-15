@@ -2,8 +2,42 @@
 # Actualizado em cada edição pelas tarefas agendadas (página "dados/ataques" no Notion).
 # Regras: só ataques noticiados por meios credíveis ou confirmados pela empresa; nunca links
 # para sites de grupos criminosos nem para dados roubados. Os resolvidos saem 30 dias depois.
-actualizado: 2026-12-14 19:39
+actualizado: 2026-12-15 07:55
 ataques:
+  - id: wizz-air
+    empresa: Wizz Air
+    sector: Aviação
+    pais: Hungria
+    regiao: europa
+    tipo: Roubo de dados de contas de clientes
+    detectado: 2026-12-14
+    resolvido:
+    estado: em-curso
+    autores: Desconhecidos
+    confirmado: sim
+    resumo: "A Wizz Air revelou um incidente que expôs e-mails e senhas cifradas de clientes. A companhia pediu a todos que mudem a senha, porque os hackers podem tentar entrar nas contas."
+    noticias:
+      - cinco-companhias-aereas-revelam-fugas-de-dados
+    fontes:
+      - nome: "SecurityWeek: Five European Airlines Disclose Customer Data Breaches"
+        url: https://www.securityweek.com/five-european-airlines-disclose-customer-data-breaches/
+  - id: lot-polish-airlines
+    empresa: LOT Polish Airlines (fornecedor de reclamações)
+    sector: Aviação
+    pais: Polónia
+    regiao: europa
+    tipo: Intrusão num fornecedor com acessos roubados
+    detectado: 2026-12-14
+    resolvido:
+    estado: recuperacao
+    autores: Desconhecidos
+    confirmado: sim
+    resumo: "Hackers usaram acessos roubados a um fornecedor que trata as reclamações da LOT e descarregaram alguns dados antes de serem bloqueados. A companhia não detalhou que dados foram levados."
+    noticias:
+      - cinco-companhias-aereas-revelam-fugas-de-dados
+    fontes:
+      - nome: "SecurityWeek: Five European Airlines Disclose Customer Data Breaches"
+        url: https://www.securityweek.com/five-european-airlines-disclose-customer-data-breaches/
   - id: etherscan
     empresa: Etherscan
     sector: Moedas digitais (consulta da rede Ethereum)
@@ -43,7 +77,7 @@ ataques:
         url: https://therecord.media/cyberattack-hits-czech-interior-ministry
 
   - id: apexx-ryanair
-    empresa: APEXX (pagamentos da Ryanair)
+    empresa: APEXX (pagamentos da Ryanair, Jet2 e Virgin Atlantic)
     sector: Finanças (processamento de pagamentos)
     pais: Reino Unido
     regiao: europa
@@ -53,14 +87,17 @@ ataques:
     estado: recuperacao
     autores: Desconhecidos
     confirmado: sim
-    resumo: "Hackers viram nomes, contactos e códigos de reserva de cerca de 500 mil passageiros da Ryanair na base da APEXX. A APEXX diz que o ataque foi contido e a Ryanair suspendeu os pagamentos por esta empresa."
+    resumo: "O ataque à APEXX, empresa de pagamentos de Londres, expôs dados de mais de 575 mil clientes da Ryanair, da Jet2 e da Virgin Atlantic. Na Jet2, menos de duas dezenas tiveram dados de pagamento expostos."
     noticias:
+      - cinco-companhias-aereas-revelam-fugas-de-dados
       - fuga-expoe-dados-de-500-mil-clientes-ryanair
     fontes:
       - nome: "BleepingComputer: Ryanair data breach at payment provider impacts 500,000 passengers"
         url: https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/
       - nome: "Irish Examiner: Personal details of 500,000 Ryanair passengers exposed in breach"
         url: https://www.irishexaminer.com/news/arid-41949574.html
+      - nome: "SecurityWeek: Five European Airlines Disclose Customer Data Breaches"
+        url: https://www.securityweek.com/five-european-airlines-disclose-customer-data-breaches/
 
   - id: origin-energy-1bill
     empresa: Origin Energy (1Bill)
