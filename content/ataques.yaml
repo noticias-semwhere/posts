@@ -2,7 +2,7 @@
 # Actualizado em cada edição pelas tarefas agendadas (página "dados/ataques" no Notion).
 # Regras: só ataques noticiados por meios credíveis ou confirmados pela empresa; nunca links
 # para sites de grupos criminosos nem para dados roubados. Os resolvidos saem 30 dias depois.
-actualizado: 2026-12-15 07:55
+actualizado: 2026-12-15 19:38
 ataques:
   - id: wizz-air
     empresa: Wizz Air
@@ -64,10 +64,10 @@ ataques:
     tipo: Ataque que obrigou a desligar toda a rede informática
     detectado: 2026-12-11
     resolvido:
-    estado: em-curso
+    estado: recuperacao
     autores: Desconhecidos
     confirmado: sim
-    resumo: "O ministério desligou toda a rede depois de um ataque «muito sério», parando o portal do cidadão, a app de identidade digital e os pedidos de documentos. O ministro diz que a rapidez evitou o roubo de dados."
+    resumo: "O ministério desligou toda a rede depois de um ataque «muito sério», parando o portal do cidadão, a app de identidade digital e os pedidos de documentos. Os portais do Governo já voltaram a funcionar."
     noticias:
       - ataque-desliga-servicos-do-governo-checo
     fontes:
@@ -75,6 +75,8 @@ ataques:
         url: https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/
       - nome: "The Record: Cyberattack hits Czech interior ministry"
         url: https://therecord.media/cyberattack-hits-czech-interior-ministry
+      - nome: "Expats.cz: Czech government portals return online following cyberattack"
+        url: https://www.expats.cz/czech-news/article/czech-government-portals-return-online-following-cyberattack
 
   - id: apexx-ryanair
     empresa: APEXX (pagamentos da Ryanair, Jet2 e Virgin Atlantic)
@@ -317,7 +319,7 @@ ataques:
     estado: recuperacao
     autores: Desconhecidos
     confirmado: sim
-    resumo: "Um programa malicioso parou cinco terminais de contentores em Durban, o porto mais movimentado do país. A Transnet diz que a ameaça foi contida e está a reabrir os terminais dois de cada vez."
+    resumo: "Um programa malicioso parou terminais de contentores em Durban. O sistema dos terminais voltou a funcionar e a actividade está em cerca de 85%, mas a força maior mantém-se até os clientes voltarem a ligar-se."
     noticias:
       - ataque-para-cinco-terminais-do-porto-de-durban
     fontes:
@@ -325,6 +327,8 @@ ataques:
         url: https://www.securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack/
       - nome: "EWN: Transnet declares force majeure after cyberattack disrupts five container terminals"
         url: https://www.ewn.co.za/transnet-port-terminals-declares-force-majeure-after-cyberattack-disrupts-five-container-terminals/
+      - nome: "SAnews: Transnet Port Terminals fully resumes operations after cyber threat"
+        url: https://www.sanews.gov.za/node/86262
 
   - id: nestle
     empresa: Nestlé
@@ -494,10 +498,13 @@ ataques:
     estado: em-curso
     autores: Desconhecidos
     confirmado: sim
-    resumo: "Hackers entraram numa base com cerca de 14 milhões de registos de clientes australianos, com nomes, moradas e telefones. Cartões e senhas ficaram a salvo e o sistema atacado continua desligado."
+    resumo: "Dois ataques, a 4 e 8 de Dezembro, expuseram dados de 14 milhões de clientes e obrigaram a desligar sistemas. As compras online continuam paradas e faltam fruta, leite e carne nas lojas."
     noticias:
+      - ataque-deixa-prateleiras-vazias-na-woolworths
       - ataque-expoe-dados-de-14-milhoes-de-australianos
     fontes:
+      - nome: "SecurityWeek (AP): Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia's Woolworths Grocery Stores"
+        url: https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/
       - nome: "BleepingComputer: Woolworths discloses data breach affecting 14 million Australians"
         url: https://bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians
 
