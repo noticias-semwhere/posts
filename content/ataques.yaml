@@ -2,8 +2,25 @@
 # Actualizado em cada edição pelas tarefas agendadas (página "dados/ataques" no Notion).
 # Regras: só ataques noticiados por meios credíveis ou confirmados pela empresa; nunca links
 # para sites de grupos criminosos nem para dados roubados. Os resolvidos saem 30 dias depois.
-actualizado: 2026-12-15 19:38
+actualizado: 2026-12-16 07:33
 ataques:
+  - id: deutz-serdia
+    empresa: Deutz
+    sector: Indústria (motores)
+    pais: Alemanha
+    regiao: europa
+    tipo: Ataque a fornecedor (actualizações com vírus que rouba senhas)
+    detectado: 2026-12-02
+    resolvido:
+    estado: em-curso
+    autores: Desconhecidos
+    confirmado: nao
+    resumo: "Hackers invadiram o serviço de actualizações do SerDia, programa de diagnóstico da Deutz, e espalharam um vírus que rouba senhas. A Microsoft conta mais de mil computadores afectados em centenas de empresas."
+    noticias:
+      - ataque-a-fabricante-de-motores-espalha-virus
+    fontes:
+      - nome: "SecurityWeek: Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations"
+        url: https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/
   - id: wizz-air
     empresa: Wizz Air
     sector: Aviação
