@@ -2,8 +2,76 @@
 # Actualizado em cada edição pelas tarefas agendadas (página "dados/ataques" no Notion).
 # Regras: só ataques noticiados por meios credíveis ou confirmados pela empresa; nunca links
 # para sites de grupos criminosos nem para dados roubados. Os resolvidos saem 30 dias depois.
-actualizado: 2026-12-16 07:33
+actualizado: 2026-12-16 19:38
 ataques:
+  - id: trend-micro
+    empresa: Trend Micro
+    sector: Segurança informática (antivírus)
+    pais: Japão
+    regiao: asia
+    tipo: Intrusão por falha da Microsoft (NemesIIS)
+    detectado: 2026-12-15
+    resolvido:
+    estado: em-curso
+    autores: Desconhecidos
+    confirmado: sim
+    resumo: "Hackers usaram a falha NemesIIS para roubar senhas, nomes e e-mails do portal dos revendedores da Trend Micro. A empresa diz que os produtos não foram afectados e já mudou as senhas expostas."
+    noticias:
+      - hackers-invadem-empresa-de-antivirus
+    fontes:
+      - nome: "SecurityWeek: Trend Micro Hacked via NemesIIS Vulnerability"
+        url: https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/
+  - id: athene
+    empresa: Athene
+    sector: Finanças (seguros e reformas)
+    pais: Estados Unidos
+    regiao: americas
+    tipo: Intrusão com acesso a dados pessoais
+    detectado: 2026-12-09
+    resolvido:
+    estado: em-curso
+    autores: Desconhecidos
+    confirmado: sim
+    resumo: "A seguradora detectou a 9 de Dezembro uma intrusão em que podem ter sido vistos dados pessoais de muitas pessoas. Diz que as operações continuam e que não há perdas de dinheiro."
+    noticias:
+      - onda-de-ataques-atinge-seguradoras-dos-eua
+    fontes:
+      - nome: "SecurityWeek: Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents"
+        url: https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/
+  - id: allstate
+    empresa: Allstate
+    sector: Seguros
+    pais: Estados Unidos
+    regiao: americas
+    tipo: Actividade suspeita acelerada por IA, com sistemas desligados
+    detectado: 2026-11-18
+    resolvido:
+    estado: recuperacao
+    autores: Desconhecidos
+    confirmado: sim
+    resumo: "A seguradora desligou sistemas após actividade suspeita, o que perturbou o atendimento e a venda de seguros desde 23 de Novembro. Diz ter feito grandes progressos, mas ainda investiga se houve dados roubados."
+    noticias:
+      - onda-de-ataques-atinge-seguradoras-dos-eua
+    fontes:
+      - nome: "SecurityWeek: Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents"
+        url: https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/
+  - id: metlife
+    empresa: MetLife
+    sector: Seguros
+    pais: Estados Unidos
+    regiao: americas
+    tipo: Intrusão com exposição de dados nos portais de benefícios
+    detectado: 2026-11-18
+    resolvido:
+    estado: recuperacao
+    autores: Desconhecidos
+    confirmado: sim
+    resumo: "A MetLife revelou à SEC que um incidente detectado a 18 de Novembro expôs dados nos portais de benefícios de grupo. Os portais estiveram desligados menos de um dia e já voltaram."
+    noticias:
+      - onda-de-ataques-atinge-seguradoras-dos-eua
+    fontes:
+      - nome: "SecurityWeek: Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents"
+        url: https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/
   - id: deutz-serdia
     empresa: Deutz
     sector: Indústria (motores)
@@ -282,10 +350,13 @@ ataques:
     estado: recuperacao
     autores: Desconhecidos
     confirmado: sim
-    resumo: "A empresa, com 83 milhões de clientes, desligou o site, a app e as linhas de apoio depois de detectar actividade suspeita. Diz que está a repor os sistemas e que não encontrou dados de clientes afectados."
+    resumo: "A empresa, com 83 milhões de clientes, desligou sistemas depois de detectar actividade suspeita. Repôs as operações dos planos de reforma após quase duas semanas, mas a recuperação total continua."
     noticias:
+      - onda-de-ataques-atinge-seguradoras-dos-eua
       - ataque-deixa-clientes-da-principal-sem-acesso
     fontes:
+      - nome: "SecurityWeek: Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents"
+        url: https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/
       - nome: "BleepingComputer: Principal Financial Group cyberattack forces systems offline"
         url: https://bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline
 
@@ -512,10 +583,10 @@ ataques:
     tipo: Intrusão com roubo de dados de clientes
     detectado: 2026-12-04
     resolvido:
-    estado: em-curso
+    estado: recuperacao
     autores: Desconhecidos
     confirmado: sim
-    resumo: "Dois ataques, a 4 e 8 de Dezembro, expuseram dados de 14 milhões de clientes e obrigaram a desligar sistemas. As compras online continuam paradas e faltam fruta, leite e carne nas lojas."
+    resumo: "Dois ataques, a 4 e 8 de Dezembro, expuseram dados de 14 milhões de clientes e obrigaram a desligar sistemas. Os pontos de fidelização voltaram às caixas, mas as compras online e a app continuam paradas."
     noticias:
       - ataque-deixa-prateleiras-vazias-na-woolworths
       - ataque-expoe-dados-de-14-milhoes-de-australianos
@@ -524,6 +595,8 @@ ataques:
         url: https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/
       - nome: "BleepingComputer: Woolworths discloses data breach affecting 14 million Australians"
         url: https://bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians
+      - nome: "iTWire: Woolworths has issued a new statement as rewards dollars return to the checkout and the app stays dark"
+        url: https://itwire.com/business-it-news/security/woolworths-has-issued-a-new-statement-as-rewards-dollars-return-to-the-checkout-and-the-app-stays-dark
 
   - id: american-bar-association
     empresa: American Bar Association (ABA)
