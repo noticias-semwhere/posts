@@ -2,8 +2,25 @@
 # Actualizado em cada edição pelas tarefas agendadas (página "dados/ataques" no Notion).
 # Regras: só ataques noticiados por meios credíveis ou confirmados pela empresa; nunca links
 # para sites de grupos criminosos nem para dados roubados. Os resolvidos saem 30 dias depois.
-actualizado: 2026-12-16 19:38
+actualizado: 2026-12-17 07:55
 ataques:
+  - id: redis
+    empresa: Redis
+    sector: Software (bases de dados)
+    pais: Estados Unidos
+    regiao: americas
+    tipo: Roubo de contas de programadores (ataque a fornecedor)
+    detectado: 2026-12-16
+    resolvido:
+    estado: em-curso
+    autores: Desconhecidos
+    confirmado: nao
+    resumo: "Hackers tomaram as contas GitHub de dois engenheiros da Redis para atacar a chave que assina os pacotes Linux e copiaram dados de 26 bases de dados de clientes. Não foram encontradas versões alteradas do programa."
+    noticias:
+      - hackers-roubam-contas-de-engenheiros-da-redis
+    fontes:
+      - nome: "The Hacker News: Two Redis Engineers' GitHub Accounts Hijacked in Attack on Linux Package Signing Key"
+        url: https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html
   - id: trend-micro
     empresa: Trend Micro
     sector: Segurança informática (antivírus)
