@@ -2,8 +2,42 @@
 # Actualizado em cada edição pelas tarefas agendadas (página "dados/ataques" no Notion).
 # Regras: só ataques noticiados por meios credíveis ou confirmados pela empresa; nunca links
 # para sites de grupos criminosos nem para dados roubados. Os resolvidos saem 30 dias depois.
-actualizado: 2026-12-17 07:55
+actualizado: 2026-12-17 19:55
 ataques:
+  - id: departamento-justica-eua
+    empresa: Departamento de Justiça dos EUA
+    sector: Governo (justiça)
+    pais: Estados Unidos
+    regiao: americas
+    tipo: Invasão de servidor através de falha (NemesIIS)
+    detectado: 2026-12-16
+    resolvido:
+    estado: em-curso
+    autores: Desconhecidos
+    confirmado: sim
+    resumo: "O Departamento de Justiça dos EUA confirmou um ataque a um sistema antigo de contactos de emergência, já desligado. A Gambit Security diz que os hackers usaram a falha NemesIIS e copiaram oito bases de dados."
+    noticias:
+      - hackers-entram-em-sistema-da-justica-dos-eua
+    fontes:
+      - nome: "SecurityWeek: US Justice Department Reportedly Hacked via NemesIIS Vulnerability"
+        url: https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/
+  - id: abbott-exact-sciences
+    empresa: Abbott (unidade de diagnóstico do cancro, antiga Exact Sciences)
+    sector: Saúde
+    pais: Estados Unidos
+    regiao: americas
+    tipo: Roubo de dados com chamada telefónica falsa
+    detectado: 2026-07-08
+    resolvido: 2026-12-11
+    estado: resolvido
+    autores: ShinyHunters
+    confirmado: sim
+    resumo: "Hackers entraram com uma chamada falsa nos sistemas da antiga Exact Sciences e roubaram dados médicos e pessoais. Registos oficiais apontam 14,5 milhões de afectados; a Abbott terminou a análise e está a avisar as vítimas."
+    noticias:
+      - fuga-na-abbott-pode-atingir-14-5-milhoes
+    fontes:
+      - nome: "SecurityWeek: Abbott Data Breach Reportedly Impacts 14.5 Million People"
+        url: https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/
   - id: redis
     empresa: Redis
     sector: Software (bases de dados)
