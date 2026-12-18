@@ -2,8 +2,28 @@
 # Actualizado em cada edição pelas tarefas agendadas (página "dados/ataques" no Notion).
 # Regras: só ataques noticiados por meios credíveis ou confirmados pela empresa; nunca links
 # para sites de grupos criminosos nem para dados roubados. Os resolvidos saem 30 dias depois.
-actualizado: 2026-12-17 19:55
+actualizado: 2026-12-18 19:50
 ataques:
+  - id: redsys
+    empresa: Redsys
+    sector: Pagamentos com cartão
+    pais: Espanha
+    regiao: europa
+    tipo: Intrusão com roubo de dados de cartões
+    detectado: 2026-12-15
+    resolvido:
+    estado: em-curso
+    autores: Desconhecidos
+    confirmado: sim
+    resumo: "A Redsys, que processa pagamentos com cartão de bancos espanhóis, revelou um ataque no fim-de-semana da Black Friday. Podem ter ficado expostos dados de cerca de 500 mil cartões."
+    noticias:
+      - o-que-fazer-se-os-dados-do-cartao
+    fontes:
+      - nome: "BleepingComputer: Hackers breach Redsys payment gateway, 500,000 credit cards exposed"
+        url: https://bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed
+      - nome: "The Next Web: Cyberattack on Spain's Redsys exposes data from 500,000 bank cards"
+        url: https://thenextweb.com/news/redsys-cyberattack-500000-bank-cards
+
   - id: departamento-justica-eua
     empresa: Departamento de Justiça dos EUA
     sector: Governo (justiça)
@@ -977,16 +997,19 @@ ataques:
     sector: Tecnologia
     pais: Canadá
     regiao: americas
-    tipo: Intrusão pela conta de um funcionário
+    tipo: Intrusão através de uma falsa entrevista de emprego
     detectado: 2026-11-19
     resolvido:
     estado: recuperacao
     autores: Desconhecidos
     confirmado: sim
-    resumo: "Um hacker usou a conta GitHub de um funcionário, copiou código e levou nomes e e-mails de alguns clientes. Os cofres de senhas não foram tocados e a empresa já repôs versões limpas dos serviços."
+    resumo: "O ataque começou com uma falsa entrevista de emprego a um programador e levou nomes e e-mails de clientes dos EUA. Os cofres de senhas não foram tocados, diz a empresa no relatório final."
     noticias:
+      - falsa-entrevista-abriu-ataque-a-1password
       - ataque-a-1password-expoe-nomes-e-e-mails
     fontes:
+      - nome: "The Hacker News: 1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft"
+        url: https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html
       - nome: "TechCrunch: 1Password said hackers broke into its internal systems, but customer passwords are safe"
         url: https://techcrunch.com/2026/11/25/1password-said-hackers-broke-into-its-internal-systems-but-customer-passwords-are-safe/
       - nome: "The Hacker News: 1Password Hacked, Customer Data and Source Code Stolen in GitHub Account Breach"
