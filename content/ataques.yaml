@@ -2,8 +2,27 @@
 # Actualizado em cada edição pelas tarefas agendadas (página "dados/ataques" no Notion).
 # Regras: só ataques noticiados por meios credíveis ou confirmados pela empresa; nunca links
 # para sites de grupos criminosos nem para dados roubados. Os resolvidos saem 30 dias depois.
-actualizado: 2026-12-18 19:50
+actualizado: 2026-12-19 19:55
 ataques:
+  - id: hostelworld
+    empresa: Hostelworld
+    sector: Reservas de alojamento (hostels)
+    pais: Irlanda
+    regiao: europa
+    tipo: Intrusão com roubo de dados de clientes
+    detectado: 2026-12-10
+    resolvido: 2026-12-10
+    estado: resolvido
+    autores: Desconhecidos
+    confirmado: sim
+    resumo: "A Hostelworld confirmou que um intruso viu nomes, contactos e reservas de clientes a 10 de Dezembro. A falha foi corrigida, mas burlões já usam os dados no WhatsApp."
+    noticias:
+      - fuga-na-hostelworld-alimenta-burlas-no-whatsapp
+    fontes:
+      - nome: "Malwarebytes: WhatsApp scammers exploit stolen Hostelworld booking details"
+        url: https://malwarebytes.com/blog/data-breaches/2026/12/whatsapp-scammers-exploit-stolen-hostelworld-booking-details
+      - nome: "BleepingComputer: Hostelworld data breach exposes guest bookings, contact details"
+        url: https://bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details
   - id: redsys
     empresa: Redsys
     sector: Pagamentos com cartão
