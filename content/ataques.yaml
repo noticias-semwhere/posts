@@ -2,8 +2,27 @@
 # Actualizado em cada edição pelas tarefas agendadas (página "dados/ataques" no Notion).
 # Regras: só ataques noticiados por meios credíveis ou confirmados pela empresa; nunca links
 # para sites de grupos criminosos nem para dados roubados. Os resolvidos saem 30 dias depois.
-actualizado: 2026-12-19 19:55
+actualizado: 2026-12-20 19:55
 ataques:
+  - id: barnes-noble-press
+    empresa: Barnes & Noble (Barnes & Noble Press)
+    sector: Livrarias e autopublicação
+    pais: Estados Unidos
+    regiao: americas
+    tipo: Ataque a sistemas de parceiros
+    detectado: 2026-12-18
+    resolvido:
+    estado: em-curso
+    autores: Desconhecidos
+    confirmado: sim
+    resumo: "A Barnes & Noble desligou por precaução o site onde autores publicam livros, depois de um ataque a parceiros. Diz que dados e pagamentos estão a salvo."
+    noticias:
+      - barnes-noble-desliga-site-apos-ataque
+    fontes:
+      - nome: "Barnes & Noble Press: Update Regarding the BN Press Website"
+        url: https://help-press.barnesandnoble.com/hc/en-us/articles/60102254333851-Update-Regarding-the-BN-Press-Website
+      - nome: "SecurityWeek: In Other News: Deloitte Breach Affects 390k, Google's Gemini Titanium, Record Crypto Theft"
+        url: https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/
   - id: hostelworld
     empresa: Hostelworld
     sector: Reservas de alojamento (hostels)
@@ -577,10 +596,10 @@ ataques:
     tipo: Ataque à cadeia de produção de programas e intrusão no serviço HCP Terraform
     detectado: 2026-12-07
     resolvido:
-    estado: em-curso
+    estado: recuperacao
     autores: Desconhecidos
     confirmado: sim
-    resumo: "A HashiCorp confirmou que o ataque ao HCP Terraform atingiu um pequeno grupo de clientes, já avisados. O serviço está parado desde 9 de Dezembro e ainda não tem data de regresso."
+    resumo: "A HashiCorp confirmou que um intruso atingiu um pequeno grupo de clientes do HCP Terraform. O serviço voltou a funcionar ao fim de seis dias desligado."
     noticias:
       - ataque-deixa-servico-da-hashicorp-fora-do-ar
       - hackers-roubam-chaves-da-hashicorp
@@ -589,6 +608,8 @@ ataques:
         url: https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html
       - nome: "The Hacker News: HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack"
         url: https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html
+      - nome: "The Next Web: HCP Terraform is back online after a breach kept it down for six days"
+        url: https://thenextweb.com/news/hcp-terraform-restored-hashicorp-breach-github-bots
 
   - id: institutos-superiores-angola
     empresa: Universidade Óscar Ribas, ISPEKA e ISPAJ
