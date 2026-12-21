@@ -19,6 +19,24 @@
     <div><p>Duração média</p><b>{{ resumo.media }} {{ 'dia' if resumo.media == 1 else 'dias' }}</b></div>
   </section>
 
+  <section class="mapa" aria-labelledby="t-mapa">
+    <h2 id="t-mapa">Onde estão os ataques</h2>
+    <p>O mapa mostra os casos que acompanhamos, e não todos os ataques do mundo. Cada ponto indica o país da organização atingida, não a origem do ataque. <a href="{{ root }}como-verificamos/">Como verificamos</a></p>
+    {% if mapa.contornos %}
+    {% macro pontos(lista, margem) %}{% for p in lista if p.r %}<g class="mapa-ponto" data-filtro="{{ p.slug }}" transform="translate({{ p.x }} {{ p.y }})"><title>{{ p.pais }}: {{ p.total }}</title>
+      {% if p.confirmados < p.total %}<circle class="mapa-por-confirmar" r="{{ p.r + margem }}"/>{% endif %}{% if p.confirmados %}<circle class="mapa-confirmado" r="{{ p.r }}"/>{% endif %}{% if p.total > 1 %}<text dy=".35em">{{ p.total }}</text>{% endif %}</g>
+    {% endfor %}{% endmacro %}
+    <div class="mapa-dois">
+      <figure><svg viewBox="0 5 1030 450" aria-hidden="true"><path id="terra" class="mapa-terra" transform="scale(.1)" d="{{ mapa.contornos }}"/>{{ pontos(mapa.mundo, 5) }}</svg><figcaption>Mundo</figcaption></figure>
+      {% if mapa.europa %}<figure class="mapa-europa"><svg viewBox="462 56 146 112" aria-hidden="true"><use href="#terra"/>{{ pontos(mapa.europa, 2) }}</svg><figcaption>Europa</figcaption></figure>{% endif %}
+    </div>
+    <p class="mapa-legenda"><span class="l-confirmado">Confirmado pela organização ou por uma autoridade</span><span class="l-por-confirmar">Há casos noticiados, mas ainda por confirmar</span></p>
+    {% endif %}
+    <div class="filtros" role="group" aria-label="Filtrar por país">
+      {% for p in mapa.paises %}<button type="button" data-filtro="{{ p.slug }}" aria-pressed="false">{{ p.pais }} <b>{{ p.total }}</b></button>{% endfor %}
+    </div>
+  </section>
+
   <div class="filtros ataques-filtros" role="group" aria-label="Filtrar por estado">
     <button type="button" data-filtro="todas" aria-pressed="true">Todos</button>
     <button type="button" data-filtro="em-curso" aria-pressed="false">Em curso</button>

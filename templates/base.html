@@ -2,9 +2,9 @@
 <html lang="pt">
 <head>
 <meta charset="utf-8">
-{# Segurança: o navegador só executa os dois scripts deste ficheiro (identificados pelo sha256 do seu texto)
+{# Segurança: o navegador só executa o static/site.js e os dois scripts deste ficheiro (identificados pelo sha256 do seu texto)
    e só carrega fontes do Google. Se mudar o texto de um dos <script> abaixo, actualize o hash respectivo. #}
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-A0KwjUNuGROqtTHyadK2J9yMGhDTJarbPiFv2ynoTHk=' 'sha256-KoSOyBBMG26yrGXwGpL7+SGmMcQUE4pqDgIXfHiDDRo='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-A0KwjUNuGROqtTHyadK2J9yMGhDTJarbPiFv2ynoTHk=' 'sha256-KoSOyBBMG26yrGXwGpL7+SGmMcQUE4pqDgIXfHiDDRo='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{% block titulo %}{{ site.nome }} | {{ site.descricao }}{% endblock %}</title>
@@ -27,6 +27,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Caladea:wght@700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{{ root }}static/style.css">
+<script src="{{ root }}static/site.js" defer></script>
 <script>try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 </head>
 <body class="{% block corpo_classe %}{% endblock %}">
@@ -42,6 +43,7 @@
       <a href="{{ root }}sobre/"{% if menu == 'sobre' %} aria-current="page"{% endif %}>Sobre</a>
     </nav>
     <div class="topo-accoes">
+      <a class="lupa" href="{{ root }}pesquisa/" aria-label="Pesquisar" title="Pesquisar"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg></a>
       <button class="tema" type="button" aria-label="Mudar entre modo claro e escuro" title="Modo claro / escuro">
         <svg class="i-sol" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg>
         <svg class="i-lua" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.6A8.2 8.2 0 0 1 9.4 4a8.2 8.2 0 1 0 10.6 10.6z"/></svg>
@@ -64,6 +66,8 @@
       <a href="{{ root }}ataques/">Ataques em curso</a>
       <a href="{{ root }}fichas/">Fichas das vulnerabilidades</a>
       <a href="{{ root }}dicas/">Dicas de segurança</a>
+      <a href="{{ root }}como-verificamos/">Como verificamos</a>
+      <a href="{{ root }}pesquisa/">Pesquisar</a>
       <a href="{{ root }}sobre/">Sobre</a>
       <a href="{{ root }}feed.xml">RSS</a>
       {% if site.canal_whatsapp %}<a href="{{ site.canal_whatsapp }}">Canal do WhatsApp</a>{% endif %}

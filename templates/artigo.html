@@ -39,6 +39,7 @@
       <section class="fontes">
         <h2>Fontes</h2>
         <ul>{% for f in it.fontes %}<li><a href="{{ f.url }}" rel="noopener"><span>{{ f.dominio }}</span>{{ f.nome.split(': ', 1)[-1] }}</a></li>{% endfor %}</ul>
+        <p><a class="ligacao" href="{{ root }}como-verificamos/">Como verificamos as notícias</a></p>
       </section>
       {% endif %}
 

@@ -263,6 +263,54 @@ svg { display: block; }
 .faixa-fichas { background: #141924; --surface: #1b2130; }
 :root[data-theme="light"] .faixa-fichas { background: var(--deep); --surface: #171c26; }
 
+/* ---------- pesquisa ---------- */
+.lupa { width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--line); background: var(--surface); display: grid; place-items: center; }
+.lupa:hover { background: var(--surface-2); }
+.lupa svg { width: 19px; height: 19px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; }
+.pesquisa { margin-top: 26px; max-width: 640px; }
+.pesquisa label { display: block; font-size: 15px; font-weight: 600; margin-bottom: 8px; }
+.pesquisa div { display: flex; gap: 10px; }
+.pesquisa input { flex: 1; min-width: 0; height: 48px; padding: 0 16px; font: 400 17px/1 var(--sans); color: var(--ink); background: var(--surface); border: 1px solid var(--ink-3); border-radius: var(--r-sm); }
+.pesquisa-estado { color: var(--ink-2); min-height: 1.6em; margin: 0 0 8px; }
+.pesquisa-lista { list-style: none; margin: 0; padding: 0 0 72px; max-width: 760px; }
+.pesquisa-lista li { padding: 18px 0; border-top: 1px solid var(--line); }
+.pesquisa-lista a { font-size: 20px; font-weight: 700; line-height: 1.25; text-decoration: none; }
+.pesquisa-lista a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.pesquisa-lista p { margin: 6px 0; color: var(--ink-2); font-size: 16px; line-height: 1.5; }
+.pesquisa-lista small { color: var(--ink-3); font-size: 14px; }
+
+/* ---------- mapa dos ataques ---------- */
+.mapa { margin-bottom: 32px; }
+.mapa h2 { font-size: 26px; letter-spacing: -.02em; margin: 0 0 6px; }
+.mapa > p { margin: 0 0 14px; color: var(--ink-2); max-width: 46em; font-size: 16px; }
+.mapa-dois { display: grid; gap: 14px; grid-template-columns: minmax(0, 2.15fr) minmax(0, 1fr); }
+.mapa figure { margin: 0; display: flex; flex-direction: column; border: 1px solid var(--line); border-radius: var(--r-sm); overflow: hidden; }
+.mapa figure svg { width: 100%; height: 100%; flex: 1; }
+.mapa figcaption { padding: 8px 14px; font-size: 14px; font-weight: 600; color: var(--ink-2); border-top: 1px solid var(--line); }
+:root { --terra: #1d2330; }
+:root[data-theme="light"] { --terra: #d3dae5; }
+.mapa-terra { fill: var(--terra); stroke: var(--bg); stroke-width: 7; stroke-linejoin: round; }
+.mapa-europa .mapa-confirmado, .mapa-europa .mapa-por-confirmar { stroke-width: .7; }
+.mapa-europa .mapa-por-confirmar { stroke-dasharray: 2 1.4; }
+.mapa-europa .mapa-ponto text { font-size: 5.5px; }
+.mapa-ponto { cursor: pointer; }
+.mapa-confirmado { fill: var(--brand); stroke: var(--bg); stroke-width: 1.5; }
+.mapa-por-confirmar { fill: transparent; stroke: #e0a23a; stroke-width: 2.5; stroke-dasharray: 5 4; }
+.mapa-ponto:hover .mapa-confirmado { fill: #b92f2f; }
+.mapa-ponto text { fill: #fff; font: 700 15px var(--sans); text-anchor: middle; }
+.mapa .mapa-legenda { display: flex; flex-wrap: wrap; gap: 6px 24px; font-size: 14.5px; margin: 12px 0 16px; }
+.mapa-legenda span::before { content: ""; display: inline-block; width: 12px; height: 12px; border-radius: 50%; margin-right: 8px; vertical-align: -1px; }
+.l-confirmado::before { background: var(--brand); }
+.l-por-confirmar::before { border: 2px dashed #e0a23a; }
+.mapa .filtros button { min-height: 40px; }
+.mapa .filtros b { opacity: .7; margin-left: 3px; }
+@media (max-width: 700px) {
+  .mapa-dois { grid-template-columns: minmax(0, 1fr); }
+  .mapa-ponto text { font-size: 24px; }
+  .mapa .filtros { flex-wrap: nowrap; overflow-x: auto; margin: 0 -16px; padding: 0 16px 6px; }
+  .mapa .filtros button { flex: none; }
+}
+
 /* ---------- ataques em curso ---------- */
 .estado-em-curso { --estado: #d9822b; }
 .estado-recuperacao { --estado: #4a8fd4; }

@@ -10,9 +10,11 @@ Conteúdo em content/:
     ataques.yaml                  ataques em curso (página /ataques/)
     dicas/AAAA-MM-DD-slug.md      dicas de segurança
     sobre.md                      página "Sobre"
+    como-verificamos.md           página "Como verificamos"
 """
 import datetime as dt
 import html
+import json
 import math
 import re
 import shutil
@@ -25,6 +27,7 @@ import yaml
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
 from ilustracoes import svg as ilustracao
+from mapa import mapa, slug as slug_pais
 from seguranca import limpar_html, url_fonte_segura
 
 ROOT = Path(__file__).parent
@@ -188,7 +191,7 @@ def ler_ataques(noticias):
             fonte["dominio"] = dominio(fonte["url"])
             fontes.append(fonte)
         a["fontes"] = fontes
-        filtros = [a["estado"]]
+        filtros = [a["estado"], slug_pais(a["pais"]), a.get("regiao") or ""]
         if a.get("regiao") == "africa" or a.get("pais") == "Angola":
             filtros.append("africa")
         a["filtros"] = " ".join(filtros)
@@ -307,7 +310,7 @@ def main():
         ficha = next((f for f in fichas if f.get("noticia") == n["slug"]), None)
         render(e, "artigo.html", f"{n['url']}index.html", it=n, relacionados=rel, ficha=ficha, og=n["og"])
     ataques = ler_ataques(noticias)
-    render(e, "ataques.html", "ataques/index.html", **ataques)
+    render(e, "ataques.html", "ataques/index.html", mapa=mapa(ataques["ataques"]), **ataques)
     render(e, "fichas.html", "fichas/index.html", itens=fichas)
     for f in fichas:
         noticia = next((n for n in noticias if n["slug"] == f.get("noticia")), None)
@@ -318,6 +321,15 @@ def main():
     sobre = (CONTENT / "sobre.md").read_text(encoding="utf-8")
     render(e, "pagina.html", "sobre/index.html", titulo="Sobre",
            corpo_html=limpar_html(markdown.markdown(sobre, extensions=["extra"])))
+    verificar = (CONTENT / "como-verificamos.md").read_text(encoding="utf-8")
+    render(e, "pagina.html", "como-verificamos/index.html", titulo="Como verificamos",
+           corpo_html=limpar_html(markdown.markdown(verificar, extensions=["extra", "sane_lists"])))
+    render(e, "pesquisa.html", "pesquisa/index.html")
+    indice = [{"k": k, "t": x.get("titulo") or f"{x['nome']} ({x['codigo']})", "r": x.get("resumo", ""), "u": x["url"],
+               "d": x["data_curta"], "c": x.get("seccao") or x.get("categoria", ""), "i": x["iso"]}
+              for k, lista in (("Notícia", noticias), ("Ficha da vulnerabilidade", fichas), ("Dica", dicas)) for x in lista]
+    indice.sort(key=lambda x: x.pop("i"), reverse=True)
+    escrever("pesquisa.json", json.dumps(indice, ensure_ascii=False, separators=(",", ":")))
     render(e, "404.html", "404.html", root=SITE.get("caminho_base", "/"))
 
     # RSS e sitemap
@@ -326,7 +338,7 @@ def main():
     for it in todos:
         it["rfc822"] = format_datetime(dt.datetime.combine(it["data"], dt.time(8, 0), dt.timezone(dt.timedelta(hours=1))))
     escrever("feed.xml", e.get_template("feed.xml").render(itens=todos[:30], base=base))
-    urls = ["", "noticias/", "ataques/", "fichas/", "dicas/", "sobre/"] + [it["url"] for it in todos]
+    urls = ["", "noticias/", "ataques/", "fichas/", "dicas/", "sobre/", "como-verificamos/", "pesquisa/"] + [it["url"] for it in todos]
     escrever("sitemap.xml", "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n"
              + "".join(f"  <url><loc>{html.escape(base + u)}</loc></url>\n" for u in urls) + "</urlset>\n")
     escrever("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {base}sitemap.xml\n")

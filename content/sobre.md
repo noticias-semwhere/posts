@@ -1,6 +1,6 @@
 O **noticias.semwhere** explica as notícias de cibersegurança, tecnologia e vida digital que interessam a quem vive em Angola, com linguagem simples e informação verificada.
 
-Começámos no Status do WhatsApp e hoje publicamos seis edições por dia no Canal do WhatsApp. Neste site estão as mesmas notícias, contadas com mais detalhe: o que aconteceu, quem é afectado, o que muda para si e o que pode fazer.
+Começámos no Status do WhatsApp e hoje publicamos todos os dias no Canal do WhatsApp. Neste site estão as mesmas notícias, contadas com mais detalhe: o que aconteceu, quem é afectado, o que muda para si e o que pode fazer.
 
 ## O que encontra aqui
 
@@ -10,6 +10,6 @@ Começámos no Status do WhatsApp e hoje publicamos seis edições por dia no Ca
 
 ## Como trabalhamos
 
-Cada notícia é confirmada em fontes credíveis, como empresas afectadas, fabricantes, autoridades, empresas de segurança e imprensa especializada, e as fontes são indicadas no fim de cada artigo. Não publicamos rumores nem conteúdo patrocinado, e não damos conselhos de investimento.
+Cada notícia é confirmada em fontes credíveis, como empresas afectadas, fabricantes, autoridades, empresas de segurança e imprensa especializada, e as fontes são indicadas no fim de cada artigo. Veja [como verificamos](../como-verificamos/). Não publicamos rumores nem conteúdo patrocinado, e não damos conselhos de investimento.
 
 Encontrou um erro? Escreva-nos pelo Canal do WhatsApp para o corrigirmos.
