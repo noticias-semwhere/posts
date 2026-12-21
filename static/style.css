@@ -266,6 +266,9 @@ svg { display: block; }
 /* ---------- pesquisa ---------- */
 .lupa { width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--line); background: var(--surface); display: grid; place-items: center; }
 .lupa:hover { background: var(--surface-2); }
+.lupa, .tema { flex: none; }
+.botao-canal { white-space: nowrap; }
+@media (min-width: 761px) and (max-width: 1190px) { .topo-in { column-gap: 14px; } .menu { gap: 0; } .menu a { padding: 8px 9px; font-size: 14.5px; } }
 .lupa svg { width: 19px; height: 19px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; }
 .pesquisa { margin-top: 26px; max-width: 640px; }
 .pesquisa label { display: block; font-size: 15px; font-weight: 600; margin-bottom: 8px; }
