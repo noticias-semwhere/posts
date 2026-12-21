@@ -2,8 +2,25 @@
 # Actualizado em cada edição pelas tarefas agendadas (página "dados/ataques" no Notion).
 # Regras: só ataques noticiados por meios credíveis ou confirmados pela empresa; nunca links
 # para sites de grupos criminosos nem para dados roubados. Os resolvidos saem 30 dias depois.
-actualizado: 2026-12-20 19:55
+actualizado: 2026-12-21 07:50
 ataques:
+  - id: quest-diagnostics
+    empresa: Quest Diagnostics
+    sector: Saúde (análises clínicas)
+    pais: Estados Unidos
+    regiao: americas
+    tipo: Intrusão com exposição de dados de saúde
+    detectado: 2026-10-21
+    resolvido:
+    estado: recuperacao
+    autores: Desconhecidos
+    confirmado: sim
+    resumo: "Um intruso entrou na plataforma que as clínicas usam para pedir análises e viu dados de saúde. O laboratório está a avisar cerca de 2,45 milhões de pessoas."
+    noticias:
+      - fuga-expoe-dados-de-saude-de-2-milhoes
+    fontes:
+      - nome: "BleepingComputer: Quest Diagnostics breach exposes health data of 2.45 million patients"
+        url: https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/
   - id: barnes-noble-press
     empresa: Barnes & Noble (Barnes & Noble Press)
     sector: Livrarias e autopublicação
