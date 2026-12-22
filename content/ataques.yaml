@@ -2,8 +2,27 @@
 # Actualizado em cada edição pelas tarefas agendadas (página "dados/ataques" no Notion).
 # Regras: só ataques noticiados por meios credíveis ou confirmados pela empresa; nunca links
 # para sites de grupos criminosos nem para dados roubados. Os resolvidos saem 30 dias depois.
-actualizado: 2026-12-21 07:50
+actualizado: 2026-12-22 08:10
 ataques:
+  - id: ivanti-itsm-nuvem
+    empresa: Ivanti (serviço ITSM na nuvem)
+    sector: Software para empresas (apoio informático)
+    pais: Estados Unidos
+    regiao: americas
+    tipo: Roubo de credenciais de integrações
+    detectado: 2026-12-17
+    resolvido:
+    estado: em-curso
+    autores: Desconhecidos (a Microsoft acompanha a campanha como Storm-3429)
+    confirmado: sim
+    resumo: "A Ivanti suspendeu o serviço de apoio informático na nuvem depois de atacantes acederem às chaves de ligação dos clientes. Algumas foram usadas em contas Microsoft 365. Sem data de regresso."
+    noticias:
+      - ivanti-suspende-servico-nuvem-apos-ataque
+    fontes:
+      - nome: "The Hacker News: Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365"
+        url: https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html
+      - nome: "The Hacker News: Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign"
+        url: https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html
   - id: quest-diagnostics
     empresa: Quest Diagnostics
     sector: Saúde (análises clínicas)
