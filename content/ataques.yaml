@@ -2,8 +2,46 @@
 # Actualizado em cada edição pelas tarefas agendadas (página "dados/ataques" no Notion).
 # Regras: só ataques noticiados por meios credíveis ou confirmados pela empresa; nunca links
 # para sites de grupos criminosos nem para dados roubados. Os resolvidos saem 30 dias depois.
-actualizado: 2026-12-22 08:10
+actualizado: 2026-12-23 08:10
 ataques:
+  - id: w3c
+    empresa: W3C (World Wide Web Consortium)
+    sector: Tecnologia (normas da Web)
+    pais: Internacional
+    regiao: americas
+    tipo: Intrusão com cópia de senhas cifradas
+    detectado: 2026-12-20
+    resolvido:
+    estado: recuperacao
+    autores: Desconhecidos (a W3C vê sinais de motivo financeiro)
+    confirmado: sim
+    resumo: "Um intruso entrou pelo verificador de páginas HTML, esteve 32 horas na rede e copiou senhas cifradas e correio de funcionários. A W3C repôs todas as senhas e mantém serviços desligados."
+    noticias:
+      - hackers-entram-na-w3c-e-copiam-senhas
+    fontes:
+      - nome: "The Hacker News: Hacker Breaches W3C via Critical HTML Validator Flaw"
+        url: https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html
+      - nome: "W3C: Security incident of 19-20 December 2026"
+        url: https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/
+  - id: konami-style
+    empresa: Konami (loja online Konami Style)
+    sector: Jogos e entretenimento
+    pais: Japão
+    regiao: asia
+    tipo: Intrusão com exposição de dados de clientes
+    detectado: 2026-12-16
+    resolvido:
+    estado: em-curso
+    autores: Desconhecidos
+    confirmado: sim
+    resumo: "A Konami diz que um atacante entrou na loja Konami Style e que podem ter sido copiados 2,24 milhões de registos. As senhas não foram acedidas. A loja está suspensa e a investigação continua."
+    noticias:
+      - fuga-na-konami-2-2-milhoes-de-contas
+    fontes:
+      - nome: "SecurityWeek: Konami Data Breach May Affect 2.2 Million Records"
+        url: https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/
+      - nome: "Konami: aviso sobre o incidente"
+        url: https://www.konami.com/games/corporate/ja/news/notice/20261217/
   - id: ivanti-itsm-nuvem
     empresa: Ivanti (serviço ITSM na nuvem)
     sector: Software para empresas (apoio informático)
