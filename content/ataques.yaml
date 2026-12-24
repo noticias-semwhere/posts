@@ -2,8 +2,25 @@
 # Actualizado em cada edição pelas tarefas agendadas (página "dados/ataques" no Notion).
 # Regras: só ataques noticiados por meios credíveis ou confirmados pela empresa; nunca links
 # para sites de grupos criminosos nem para dados roubados. Os resolvidos saem 30 dias depois.
-actualizado: 2026-12-23 08:10
+actualizado: 2026-12-24 08:00
 ataques:
+  - id: yazio
+    empresa: Yazio (aplicação de calorias e nutrição)
+    sector: Saúde e bem-estar (aplicação)
+    pais: Alemanha
+    regiao: europa
+    tipo: Intrusão com exposição de dados de clientes
+    detectado: 2026-11-18
+    resolvido:
+    estado: recuperacao
+    autores: Desconhecidos (pediram 25 mil euros de resgate, recusados pela empresa)
+    confirmado: sim
+    resumo: "Atacantes entraram num sistema interno da Yazio e viram nomes, e-mails e datas de nascimento. A empresa recusou pagar 25 mil euros. A autoridade alemã indica 26,5 milhões de utilizadores."
+    noticias:
+      - fuga-na-yazio-pode-atingir-26-5-milhoes
+    fontes:
+      - nome: "SecurityWeek: Hackers Accessed Data of 26.5 Million Yazio Users"
+        url: https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/
   - id: w3c
     empresa: W3C (World Wide Web Consortium)
     sector: Tecnologia (normas da Web)
