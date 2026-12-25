@@ -2,8 +2,27 @@
 # Actualizado em cada edição pelas tarefas agendadas (página "dados/ataques" no Notion).
 # Regras: só ataques noticiados por meios credíveis ou confirmados pela empresa; nunca links
 # para sites de grupos criminosos nem para dados roubados. Os resolvidos saem 30 dias depois.
-actualizado: 2026-12-24 08:00
+actualizado: 2026-12-25 07:50
 ataques:
+  - id: scylladb
+    empresa: ScyllaDB (serviço Scylla Cloud)
+    sector: Software (bases de dados na nuvem)
+    pais: Internacional
+    regiao: americas
+    tipo: Intrusão com acesso a dados de clientes
+    detectado: 2026-12-18
+    resolvido:
+    estado: recuperacao
+    autores: Desconhecidos
+    confirmado: sim
+    resumo: "Hackers entraram na nuvem Scylla Cloud entre 16 e 19 de Dezembro, por uma falha de dia zero, e atingiram 11 clientes. O ataque foi contido e não há sinais de alteração dos dados."
+    noticias:
+      - hackers-entram-na-nuvem-da-scylladb
+    fontes:
+      - nome: "SecurityWeek: ScyllaDB Cloud Breach Exposes Customer Data and Source Code"
+        url: https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/
+      - nome: "ScyllaDB: Scylla Cloud security incident"
+        url: https://www.scylladb.com/2026/12/19/scylla-cloud-security-incident/
   - id: yazio
     empresa: Yazio (aplicação de calorias e nutrição)
     sector: Saúde e bem-estar (aplicação)
@@ -198,7 +217,7 @@ ataques:
     estado: em-curso
     autores: Desconhecidos
     confirmado: nao
-    resumo: "Hackers tomaram as contas GitHub de dois engenheiros da Redis para atacar a chave que assina os pacotes Linux e copiaram dados de 26 bases de dados de clientes. Não foram encontradas versões alteradas do programa."
+    resumo: "Hackers tomaram as contas GitHub de dois engenheiros da Redis para atacar a chave que assina os pacotes Linux e copiaram dados de 26 bases de dados de clientes. Não foram encontradas versões alteradas do programa. A Redis confirmou o uso de credenciais roubadas e diz que ainda vê tentativas de acesso."
     noticias:
       - hackers-roubam-contas-de-engenheiros-da-redis
     fontes:
@@ -788,7 +807,7 @@ ataques:
     estado: recuperacao
     autores: Desconhecidos
     confirmado: sim
-    resumo: "Dois ataques, a 4 e 8 de Dezembro, expuseram dados de 14 milhões de clientes e obrigaram a desligar sistemas. Os pontos de fidelização voltaram às caixas, mas as compras online e a app continuam paradas."
+    resumo: "Dois ataques, a 4 e 8 de Dezembro, expuseram dados de 14 milhões de clientes e obrigaram a desligar sistemas. Os pontos de fidelização voltaram às caixas, mas as compras online e a app continuam paradas. A empresa diz que só voltam em 2027."
     noticias:
       - ataque-deixa-prateleiras-vazias-na-woolworths
       - ataque-expoe-dados-de-14-milhoes-de-australianos
