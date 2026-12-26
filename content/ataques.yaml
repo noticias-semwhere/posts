@@ -2,8 +2,59 @@
 # Actualizado em cada edição pelas tarefas agendadas (página "dados/ataques" no Notion).
 # Regras: só ataques noticiados por meios credíveis ou confirmados pela empresa; nunca links
 # para sites de grupos criminosos nem para dados roubados. Os resolvidos saem 30 dias depois.
-actualizado: 2026-12-25 07:50
+actualizado: 2026-12-26 07:50
 ataques:
+  - id: coinbase-erro-depositos
+    empresa: Coinbase
+    sector: Moedas digitais (corretora)
+    pais: EUA
+    regiao: americas
+    tipo: Erro explorado para desviar dinheiro da empresa
+    detectado: 2026-12-25
+    resolvido:
+    estado: recuperacao
+    autores: Desconhecidos
+    confirmado: sim
+    resumo: "Atacantes exploraram um erro no processamento de depósitos para levar dinheiro da própria Coinbase. A empresa diz que o erro foi corrigido e que os fundos dos clientes não foram afectados."
+    noticias:
+      - coinbase-perde-dinheiro-erro-depositos
+    fontes:
+      - nome: "The Hacker News: Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds"
+        url: https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html
+  - id: alfandega-coreia-do-sul
+    empresa: Serviço de Alfândega da Coreia do Sul
+    sector: Governo (declaração aduaneira de viajantes)
+    pais: Coreia do Sul
+    regiao: asia
+    tipo: Intrusão com possível exposição de dados pessoais
+    detectado: 2026-12-22
+    resolvido:
+    estado: em-curso
+    autores: Desconhecidos
+    confirmado: sim
+    resumo: "Um acesso suspeito, possivelmente com ajuda de IA, ao site de declaração de viajantes pode ter exposto dados de cerca de 860 mil pessoas. O acesso foi bloqueado e a investigação continua."
+    noticias:
+      - fuga-alfandega-sul-coreana-860-mil
+    fontes:
+      - nome: "Korea Herald: Korea Customs Service says cyberattack may have exposed 860,000 users' data"
+        url: https://www.koreaherald.com/article/10980360
+  - id: eclipse-adoptium
+    empresa: Eclipse Adoptium (Temurin)
+    sector: Software (ferramentas Java)
+    pais: Internacional
+    regiao: europa
+    tipo: Chave de assinatura exposta e link de descarga alterado
+    detectado: 2026-12-24
+    resolvido:
+    estado: recuperacao
+    autores: Desconhecidos
+    confirmado: sim
+    resumo: "Uma chave exposta em registos públicos foi usada para apontar, por quatro minutos, um download do Temurin 17 para outro servidor. A Adoptium trocou os segredos e desligou a interface de descargas."
+    noticias:
+      - chave-roubada-java-temurin
+    fontes:
+      - nome: "The Hacker News: Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing"
+        url: https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html
   - id: scylladb
     empresa: ScyllaDB (serviço Scylla Cloud)
     sector: Software (bases de dados na nuvem)
