@@ -2,8 +2,27 @@
 # Actualizado em cada edição pelas tarefas agendadas (página "dados/ataques" no Notion).
 # Regras: só ataques noticiados por meios credíveis ou confirmados pela empresa; nunca links
 # para sites de grupos criminosos nem para dados roubados. Os resolvidos saem 30 dias depois.
-actualizado: 2026-12-26 07:50
+actualizado: 2026-12-27 07:55
 ataques:
+  - id: nexi
+    empresa: Nexi
+    sector: Pagamentos (processador de cartões)
+    pais: Itália
+    regiao: europa
+    tipo: Intrusão com roubo de dados de cartões
+    detectado: 2026-12-10
+    resolvido:
+    estado: recuperacao
+    autores: Desconhecidos
+    confirmado: sim
+    resumo: "A empresa detectou um acesso não autorizado a 10 de Dezembro. Foram roubados dados de cerca de 42 mil transacções e, em poucos casos, o código CVV do cartão."
+    noticias:
+      - fuga-na-nexi-expoe-dados-de-cartoes
+    fontes:
+      - nome: "The Hacker News: Nexi breach exposes card data"
+        url: https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html
+      - nome: "Security Affairs: Nexi confirms data breach involving payment card details and some CVVs"
+        url: https://securityaffairs.com/206405/cyber-crime/nexi-confirms-data-breach-involving-payment-card-details-and-some-cvvs.html
   - id: coinbase-erro-depositos
     empresa: Coinbase
     sector: Moedas digitais (corretora)
