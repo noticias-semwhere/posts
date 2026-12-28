@@ -2,8 +2,65 @@
 # Actualizado em cada edição pelas tarefas agendadas (página "dados/ataques" no Notion).
 # Regras: só ataques noticiados por meios credíveis ou confirmados pela empresa; nunca links
 # para sites de grupos criminosos nem para dados roubados. Os resolvidos saem 30 dias depois.
-actualizado: 2026-12-27 07:55
+actualizado: 2026-12-28 07:45
 ataques:
+  - id: orlando-health
+    empresa: Orlando Health
+    sector: Saúde (rede hospitalar)
+    pais: EUA
+    regiao: americas
+    tipo: Ataque com a ferramenta de IA Artex
+    detectado: 2026-12-20
+    resolvido:
+    estado: recuperacao
+    autores: Desconhecidos
+    confirmado: sim
+    resumo: "A rede desligou sistemas a 20 de Dezembro e passou a usar papel e caneta. As urgências continuam abertas. O FBI avisou que a Artex visa saúde, bancos e governos."
+    noticias:
+      - orlando-health-volta-ao-papel-apos-ataque
+    fontes:
+      - nome: "BleepingComputer: Orlando Health confirms AI-powered ARTEX cyberattack"
+        url: https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/
+      - nome: "Security Affairs: Orlando Health confirms Artex AI cyberattack"
+        url: https://securityaffairs.com/206556/ai/orlando-health-confirms-artex-ai-cyberattack-behind-hospital-it-outage.html
+  - id: vodafone-uk
+    empresa: Vodafone UK
+    sector: Telecomunicações (operadora)
+    pais: Reino Unido
+    regiao: europa
+    tipo: Acesso indevido a dados de clientes
+    detectado: 2026-12-22
+    resolvido:
+    estado: recuperacao
+    autores: Desconhecidos
+    confirmado: sim
+    resumo: "A Vodafone detectou acesso indevido a parte dos seus sistemas. Menos de 25 mil clientes foram afectados e já foram avisados."
+    noticias:
+      - vodafone-alerta-25-mil-clientes-apos-ataque
+    fontes:
+      - nome: "Security Affairs: Vodafone UK contacts 25,000 customers after cyberattack"
+        url: https://securityaffairs.com/206666/data-breach/vodafone-uk-contacts-25000-customers-after-cyberattack.html
+      - nome: "The Guardian: Vodafone says limited information about some customers affected"
+        url: https://www.theguardian.com/business/2026/dec/27/vodafone-says-limited-information-about-some-customers-affected-by-cyber-attack
+  - id: pagamentos-china
+    empresa: Mais de 50 empresas de pagamentos
+    sector: Pagamentos
+    pais: China
+    regiao: asia
+    tipo: Ataques com IA a programas de gestão
+    detectado: 2026-12-24
+    resolvido:
+    estado: em-curso
+    autores: Desconhecidos
+    confirmado: nao
+    resumo: "O jornal Caixin diz que os atacantes entraram por programas de gestão e deram ordens falsas de transferência. A informação ainda não foi confirmada pelas empresas."
+    noticias:
+      - ataques-com-ia-visam-pagamentos-na-china
+    fontes:
+      - nome: "Security Affairs: AI-powered cyberattacks hit more than 50 Chinese payment firms"
+        url: https://securityaffairs.com/206545/hacking/ai-powered-cyberattacks-hit-more-than-50-chinese-payment-firms.html
+      - nome: "Reuters: AI-powered hack hits over 50 Chinese payment firms, Caixin reports"
+        url: https://www.reuters.com/legal/government/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports-2026-12-27/
   - id: nexi
     empresa: Nexi
     sector: Pagamentos (processador de cartões)
