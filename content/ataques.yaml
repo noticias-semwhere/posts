@@ -2,8 +2,80 @@
 # Actualizado em cada edição pelas tarefas agendadas (página "dados/ataques" no Notion).
 # Regras: só ataques noticiados por meios credíveis ou confirmados pela empresa; nunca links
 # para sites de grupos criminosos nem para dados roubados. Os resolvidos saem 30 dias depois.
-actualizado: 2026-12-28 07:45
+actualizado: 2026-12-29 08:00
 ataques:
+  - id: citrix-endpoint-management
+    empresa: Citrix (Endpoint Management)
+    sector: Tecnologia (gestão de dispositivos na nuvem)
+    pais: EUA
+    regiao: americas
+    tipo: Intrusão e roubo de dados na nuvem
+    detectado: 2026-12-24
+    resolvido:
+    estado: em-curso
+    autores: Desconhecidos
+    confirmado: sim
+    resumo: "Um atacante entrou no serviço Citrix Endpoint Management a 24 de Dezembro e copiou dados e credenciais de clientes. A Citrix pede a todos que mudem as credenciais."
+    noticias:
+      - citrix-endpoint-management-roubo-de-dados
+    fontes:
+      - nome: "The Hacker News: Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach"
+        url: https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html
+  - id: ansible-galaxy
+    empresa: Ansible Galaxy (Red Hat)
+    sector: Software (registo de código aberto)
+    pais: EUA
+    regiao: americas
+    tipo: Ataque à cadeia de fornecimento de software
+    detectado: 2026-12-26
+    resolvido:
+    estado: em-curso
+    autores: Desconhecidos
+    confirmado: sim
+    resumo: "Hackers carregaram código para roubar credenciais no registo Ansible Galaxy. O site está offline desde 26 de Dezembro. Não está confirmado o roubo de acessos do GitHub."
+    noticias:
+      - ansible-galaxy-invadido-codigo-malicioso
+    fontes:
+      - nome: "The Hacker News: Hackers Breached Ansible Galaxy and Planted Code Targeting Users' GitHub OAuth Tokens"
+        url: https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html
+      - nome: "Lava Security: Ansible Galaxy compromise"
+        url: https://lava.security/blog/ansible-galaxy-compromise
+  - id: springer-nature
+    empresa: Springer Nature
+    sector: Edição científica
+    pais: Alemanha
+    regiao: europa
+    tipo: Incidente de cibersegurança (tipo não revelado)
+    detectado: 2026-12-24
+    resolvido:
+    estado: em-curso
+    autores: Desconhecidos
+    confirmado: sim
+    resumo: "A editora desligou os sistemas por precaução após um incidente a 24 de Dezembro. Diz não ter provas de que os registos de investigação foram afectados e prevê repor o acesso por fases."
+    noticias:
+      - springer-nature-sistemas-offline-ciberataque
+    fontes:
+      - nome: "Forbes: Large research publisher offline due to major cyber attack"
+        url: https://www.forbes.com/sites/victoriaforster/2026/12/26/large-research-publisher-offline-due-to-major-cyber-attack/
+      - nome: "Ars Technica: Big scientific publisher down for five days due to cybersecurity incident"
+        url: https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/
+  - id: halopsa
+    empresa: Halo (HaloPSA)
+    sector: Software de apoio informático
+    pais: Reino Unido
+    regiao: europa
+    tipo: Exploração de falha zero-day (Halo2Shell)
+    detectado: 2026-12-27
+    resolvido:
+    estado: em-curso
+    autores: Desconhecidos
+    confirmado: sim
+    resumo: "Hackers exploram a falha Halo2Shell em servidores HaloPSA sem actualização. A Halo diz que as instâncias alojadas por si estão corrigidas e sem sinais de intrusão."
+    noticias:
+      - halo2shell-falha-halopsa-atacada
+    fontes:
+      - nome: "The Hacker News: Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers"
+        url: https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html
   - id: orlando-health
     empresa: Orlando Health
     sector: Saúde (rede hospitalar)
