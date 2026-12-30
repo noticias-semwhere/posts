@@ -2,8 +2,93 @@
 # Actualizado em cada edição pelas tarefas agendadas (página "dados/ataques" no Notion).
 # Regras: só ataques noticiados por meios credíveis ou confirmados pela empresa; nunca links
 # para sites de grupos criminosos nem para dados roubados. Os resolvidos saem 30 dias depois.
-actualizado: 2026-12-29 08:00
+actualizado: 2026-12-30 08:00
 ataques:
+  - id: google-gemini
+    empresa: Google (modelos Gemini)
+    sector: Tecnologia (inteligência artificial)
+    pais: EUA
+    regiao: americas
+    tipo: Intrusão e roubo de código de modelos de IA
+    detectado: 2026-12-24
+    resolvido:
+    estado: recuperacao
+    autores: Desconhecidos
+    confirmado: sim
+    resumo: "A Google confirmou que hackers roubaram código de modelos de IA Gemini a 24 e 25 de Dezembro, com uma credencial de um funcionário. O caso foi divulgado a 29 de Dezembro."
+    noticias:
+      - hackers-roubam-codigo-de-ia-da-google
+    fontes:
+      - nome: "The Hacker News: Google Confirms Hackers Stole Gemini 4 Code"
+        url: https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html
+  - id: apache-software-foundation
+    empresa: Apache Software Foundation
+    sector: Tecnologia (software livre)
+    pais: EUA
+    regiao: americas
+    tipo: Intrusão através de uma demonstração pública
+    detectado: 2026-12-08
+    resolvido:
+    estado: recuperacao
+    autores: Desconhecidos
+    confirmado: sim
+    resumo: "Atacantes entraram na Apache Software Foundation a 8 de Dezembro através de uma demonstração pública do Syncope (CVE-2026-149407). Há correcção nas versões 4.1.5 e 4.2.0."
+    noticias:
+      - apache-invadida-atraves-de-demonstracao
+    fontes:
+      - nome: "The Hacker News: Apache Software Foundation Breached via Public Demo"
+        url: https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html
+  - id: lantern-vpn
+    empresa: Lantern (VPN)
+    sector: Tecnologia (VPN)
+    pais: EUA
+    regiao: americas
+    tipo: Chave de assinatura da aplicação Android exposta
+    detectado: 2026-12-29
+    resolvido:
+    estado: em-curso
+    autores: Desconhecidos
+    confirmado: sim
+    resumo: "A chave de assinatura da aplicação Android da Lantern ficou exposta e, segundo a notícia, a empresa decidiu mantê-la em uso."
+    noticias:
+      - vpn-lantern-mantem-chave-exposta
+    fontes:
+      - nome: "The Hacker News: Lantern VPN Breach Exposed Android and Signing Key"
+        url: https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html
+  - id: mistral-ai-vibe
+    empresa: Mistral AI (serviço Vibe)
+    sector: Tecnologia (inteligência artificial)
+    pais: França
+    regiao: europa
+    tipo: Acesso indevido a sandboxes de utilizadores
+    detectado: 2026-12-28
+    resolvido:
+    estado: recuperacao
+    autores: Desconhecidos
+    confirmado: sim
+    resumo: "A Mistral AI avisou que houve acesso indevido a sandboxes do serviço Vibe no início de Novembro. A informação que lemos é um resumo do SecurityWeek de 28 de Dezembro."
+    noticias:
+      - mistral-ai-avisa-ataque-ao-vibe
+    fontes:
+      - nome: "SecurityWeek: Mistral AI Discloses Security Breach Affecting Vibe Users"
+        url: https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/
+  - id: phoenix-contact
+    empresa: Phoenix Contact
+    sector: Indústria (automação industrial)
+    pais: Alemanha
+    regiao: europa
+    tipo: Roubo de dados e desligação de sistemas
+    detectado: 2026-12-29
+    resolvido:
+    estado: em-curso
+    autores: Desconhecidos
+    confirmado: nao
+    resumo: "Segundo o SecurityWeek, a Phoenix Contact desligou sistemas informáticos depois de hackers roubarem dados. Há sinais de preparação de um ataque de resgate. A empresa não deu detalhes nas fontes lidas."
+    noticias:
+      - phoenix-contact-desliga-sistemas-apos-ataque
+    fontes:
+      - nome: "SecurityWeek: Industrial Automation Giant Phoenix Contact Hit by Cyberattack"
+        url: https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/
   - id: citrix-endpoint-management
     empresa: Citrix (Endpoint Management)
     sector: Tecnologia (gestão de dispositivos na nuvem)
