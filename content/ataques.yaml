@@ -2,8 +2,97 @@
 # Actualizado em cada edição pelas tarefas agendadas (página "dados/ataques" no Notion).
 # Regras: só ataques noticiados por meios credíveis ou confirmados pela empresa; nunca links
 # para sites de grupos criminosos nem para dados roubados. Os resolvidos saem 30 dias depois.
-actualizado: 2026-12-30 08:00
+actualizado: 2027-01-01 08:00
 ataques:
+  - id: datadog
+    empresa: Datadog
+    sector: Software de monitorização
+    pais: EUA
+    regiao: americas
+    tipo: Intrusão num sistema com chaves de acesso de parceiros
+    detectado: 2026-12-29
+    resolvido:
+    estado: em-curso
+    autores: Desconhecidos
+    confirmado: nao
+    resumo: "O The Information diz que hackers acederam a um sistema da Datadog no início da semana e obtiveram informação sensível, incluindo chaves de acesso de um parceiro. A empresa diz que o problema está resolvido."
+    noticias:
+      - datadog-hackers-sistema-chaves-acesso
+    fontes:
+      - nome: "Reuters: Hackers breached Datadog system, accessed partner data, The Information reports"
+        url: https://www.reuters.com/technology/hackers-breached-datadog-system-accessed-partner-data-information-reports-2026-12-31/
+      - nome: "Channel NewsAsia: Datadog says partner network issue resolved after leaked employee credentials"
+        url: https://www.channelnewsasia.com/business/cybersecurity-firm-datadog-says-partner-network-issue-resolved-after-leaked-employee-credentials-6745171
+  - id: zerotier
+    empresa: ZeroTier
+    sector: Redes privadas virtuais
+    pais: EUA
+    regiao: americas
+    tipo: Intrusão por suspeita de falha desconhecida (dia zero)
+    detectado: 2026-12-18
+    resolvido:
+    estado: recuperacao
+    autores: Desconhecidos
+    confirmado: sim
+    resumo: "Hackers entraram nos sistemas entre 18 e 22 de Dezembro. A empresa trocou credenciais e chaves, mas pede aos clientes que refaçam as redes por precaução."
+    noticias:
+      - zerotier-violacao-refazer-redes-clientes
+    fontes:
+      - nome: "The Hacker News: ZeroTier Discloses Breach Linked to Suspected Zero-Day"
+        url: https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html
+      - nome: "ZeroTier: aviso de estado do incidente"
+        url: https://status.zerotier.com/posts/details/PEAUZTB
+  - id: zoho
+    empresa: Zoho
+    sector: Software de gestão
+    pais: Índia
+    regiao: asia
+    tipo: Engenharia social e roubo de dados de clientes
+    detectado: 2026-12-30
+    resolvido:
+    estado: recuperacao
+    autores: Desconhecidos
+    confirmado: sim
+    resumo: "Atacantes tomaram duas contas de funcionários e copiaram dados de clientes, como contactos, facturas e contratos. A Zoho diz que senhas e cartões não foram expostos."
+    noticias:
+      - zoho-funcionarios-enganados-dados-clientes
+    fontes:
+      - nome: "SecurityWeek: Zoho Customer Data Exfiltrated in Social Engineering Attack"
+        url: https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/
+  - id: 37signals
+    empresa: 37signals (Basecamp e HEY)
+    sector: Software de gestão de projectos e e-mail
+    pais: EUA
+    regiao: americas
+    tipo: Chave interna exposta e usada para ver dados de contas
+    detectado: 2026-12-30
+    resolvido:
+    estado: recuperacao
+    autores: Desconhecidos
+    confirmado: sim
+    resumo: "Uma chave interna ficou pública mais de um ano e foi usada para ver dados de cerca de 76 mil contas. A empresa publicou um aviso a 30 de Dezembro."
+    noticias:
+      - 37signals-basecamp-chave-publica-76-mil-contas
+    fontes:
+      - nome: "9to5Mac: Basecamp and HEY maker discloses data breach affecting 76,000 accounts"
+        url: https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts/
+  - id: oscar-health
+    empresa: Oscar Health
+    sector: Saúde (seguros)
+    pais: EUA
+    regiao: americas
+    tipo: Fuga de dados por contas e credenciais comprometidas
+    detectado: 2026-11-23
+    resolvido:
+    estado: recuperacao
+    autores: Desconhecidos
+    confirmado: sim
+    resumo: "A seguradora de saúde confirmou três incidentes entre Novembro e Dezembro que atingiram 8.103.237 pessoas, com diagnósticos e números de segurança social. Os avisos começaram a 23 de Dezembro."
+    noticias:
+      - fuga-na-oscar-health-atinge-8-1-milhoes
+    fontes:
+      - nome: "SecurityWeek: Oscar Health Data Breaches Impact 8.1 Million People"
+        url: "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/"
   - id: google-gemini
     empresa: Google (modelos Gemini)
     sector: Tecnologia (inteligência artificial)
@@ -133,10 +222,10 @@ ataques:
     tipo: Incidente de cibersegurança (tipo não revelado)
     detectado: 2026-12-24
     resolvido:
-    estado: em-curso
+    estado: recuperacao
     autores: Desconhecidos
     confirmado: sim
-    resumo: "A editora desligou os sistemas por precaução após um incidente a 24 de Dezembro. Diz não ter provas de que os registos de investigação foram afectados e prevê repor o acesso por fases."
+    resumo: "A editora voltou a pôr os conteúdos no ar a 30 de Dezembro e vai retomar a publicação. Os sistemas de envio de artigos regressam por fases. Diz não ter provas de que os registos foram afectados."
     noticias:
       - springer-nature-sistemas-offline-ciberataque
     fontes:
