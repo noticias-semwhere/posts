@@ -2,8 +2,59 @@
 # Actualizado em cada edição pelas tarefas agendadas (página "dados/ataques" no Notion).
 # Regras: só ataques noticiados por meios credíveis ou confirmados pela empresa; nunca links
 # para sites de grupos criminosos nem para dados roubados. Os resolvidos saem 30 dias depois.
-actualizado: 2027-01-01 08:00
+actualizado: 2027-01-02 07:30
 ataques:
+  - id: foxit
+    empresa: Foxit
+    sector: Software de PDF
+    pais: EUA
+    regiao: americas
+    tipo: Falha na consola de gestão usada para roubar credenciais de clientes
+    detectado: 2026-12-29
+    resolvido:
+    estado: em-curso
+    autores: Desconhecidos
+    confirmado: sim
+    resumo: "A Foxit confirmou um ataque coordenado que explorou uma falha na Admin Console e acedeu a credenciais de clientes. A correcção não anula as credenciais já existentes e os clientes têm de as revogar."
+    noticias:
+      - foxit-consola-gestao-atacada-segredos
+    fontes:
+      - nome: "The Hacker News: Foxit Confirms Admin Console Breach"
+        url: https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html
+  - id: zapier
+    empresa: Zapier
+    sector: Automação de tarefas
+    pais: EUA
+    regiao: americas
+    tipo: Acesso indevido através da conta de um funcionário
+    detectado: 2026-03-30
+    resolvido:
+    estado: recuperacao
+    autores: Desconhecidos
+    confirmado: sim
+    resumo: "Alguém usou a conta de um funcionário para consultar registos de clientes e configurações entre 30 de Março e 27 de Julho de 2026. A Zapier revelou o caso a 1 de Janeiro e diz que chaves de acesso podem estar expostas."
+    noticias:
+      - zapier-acesso-indevido-registos-clientes
+    fontes:
+      - nome: "The Hacker News: Zapier Breach Exposes Customer Records"
+        url: https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html
+  - id: github-actions
+    empresa: GitHub
+    sector: Plataforma de código
+    pais: EUA
+    regiao: americas
+    tipo: Falha que podia comprometer fluxos do Actions
+    detectado: 2026-12-29
+    resolvido: 2026-12-30
+    estado: resolvido
+    autores: Desconhecidos
+    confirmado: sim
+    resumo: "A GitHub soube de uma falha que podia comprometer alguns fluxos do Actions e instalou uma correcção completa. O serviço teve menos disponibilidade durante o processo. Não há indicação de exploração."
+    noticias:
+      - github-actions-falha-fluxos-corrigida
+    fontes:
+      - nome: "The Hacker News: GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows"
+        url: https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html
   - id: datadog
     empresa: Datadog
     sector: Software de monitorização
